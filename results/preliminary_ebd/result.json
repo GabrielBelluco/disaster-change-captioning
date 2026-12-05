@@ -1,0 +1,17 @@
+{
+  "status": "completed",
+  "training_steps": 290560,
+  "epochs_executed": 19,
+  "selected_epoch": 14,
+  "selected_step": 203392,
+  "best_validation_loss": 2.9138828961593273,
+  "training_wall_seconds": 45493.756596185,
+  "stop_reason": "validation_patience",
+  "test_evaluated": false,
+  "session_training_steps": 276032,
+  "final_generation_skipped": true,
+  "validation_predictions": 0,
+  "checkpoint_sha256": "5982e946ef942a76b683f6f03df37a9d4b3f4628a62b4c6ef26a110eb8da849c",
+  "last_checkpoint_sha256": "b6142ed37b3e70e3a7ce56350822228bc1a0bc96c6efbcebb49a48ac9cd25767",
+  "peak_gpu_memory_bytes": 5380802560
+}

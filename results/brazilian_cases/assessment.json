@@ -1,0 +1,1080 @@
+{
+  "brasilia2024-r1c1": {
+    "id": "brasilia2024-r1c1",
+    "mudanca": "Sem mudança aparente relevante",
+    "observacao": "Campo, estrada lateral e faixas verdes mantêm a geometria e aparência geral; ",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "A legenda menciona incêndio, que corresponde ao evento estudado em Brasília, mas descreve queima generalizada e vegetação carbonizada que não consigo identificar neste recorte. Também afirma ausência de danos estruturais sem evidência suficiente.",
+        "texto": "The pre-event image shows a lush , undisturbed landscape with intact buildings , while the post-event image shows widespread scorched earth , charred vegetation , and ash-covered terrain , indicating severe wildfire damage Despite the environmental changes , the building remains visually unchanged , maintaining its original form and location , with no visible cracks , collapses , or water/mud encroachment , confirming Disaster Level 0 (No Damage) for all structures"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Estabilidade das feições maiores é compatível com o par.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, indicating stability in the area's topography, infrastructure, and vegetation patterns."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma aumento de vegetação e possível expansão agrícola sem ampliação geométrica clara.",
+        "texto": "Comparing the satellite images, there appears to be a noticeable increase in vegetation coverage in the lower right quadrant, indicating potential agricultural expansion or natural growth. The area previously dominated by barren land now shows signs of greenery, suggesting a shift in land use or environmental conditions."
+      }
+    }
+  },
+  "brasilia2024-r4c6": {
+    "id": "brasilia2024-r4c6",
+    "mudanca": "Clara",
+    "observacao": "Grande mancha escura surge na parte central/direita, preservando caminhos e faixa verde lateral; aspecto compatível com queimadas",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "Identifica alteração compatível com queima, mas acrescenta cinzas e uma frase incoerente dizendo que mudanças não se aplicam por não haver prédios.",
+        "texto": "The pre-event image shows a lush , undisturbed landscape with clear pathways , while the post-event image shows widespread scorched earth , charred vegetation , and ash-covered terrain , indicating severe wildfire damage Neither image includes buildings , but the environmental changes do not apply due to the lack of buildings"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Interpreta o escurecimento como inundação; não há evidência suficiente de superfície de água neste par.",
+        "texto": "The post-event image reveals significant flooding, with water visibly encroaching upon previously dry land, while the pre-event image shows a dry, arid landscape, free of water accumulation. Notably, the post-event scene exhibits widespread inundation, altering the terrain's appearance dramatically, compared to the undisturbed conditions observed in the pre-event imagery."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma aumento de vegetação/reflorestamento e omite a grande mancha escura.",
+        "texto": "Comparing the satellite images, there appears to be a noticeable increase in vegetation coverage within the designated area. The green patches have expanded, indicating potential growth or reforestation efforts. The overall landscape remains largely unchanged, with no significant alterations in the terrain or water bodies visible."
+      }
+    }
+  },
+  "brasilia2024-r5c1": {
+    "id": "brasilia2024-r5c1",
+    "mudanca": "Ambígua/indeterminável",
+    "observacao": "Áreas escuras já existem na imagem anterior; vias e mata mantêm o desenho, com alterações tonais discretas na parte inferior. ",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "Acerta incendio, mas areas escuras já existem na imagem anterior e repete a frase sobre ausencia de prédios",
+        "texto": "The pre-event image shows a lush , undisturbed landscape with scattered brown patches , while the post-event image shows widespread scorched earth , charred vegetation , and ash-covered terrain , indicating severe wildfire damage Neither image includes buildings , but the environmental changes do not apply to buildings , but the environmental changes do not apply due to the lack of buildings"
+      },
+      "rsccm": {
+        "classe": "parcial",
+        "comentario": "Parcial pois parece semalhante",
+        "texto": "The post-event satellite imagery reveals no discernible changes, maintaining the same dry, barren landscape with sparse vegetation, unaltered roadways, and consistent terrain features."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma aumento de verde/vegetação exuberante na parte inferior esquerda, sem suporte evidente.",
+        "texto": "Comparing the two satellite images, there appears to be a noticeable increase in vegetation coverage in the lower left quadrant. The area previously dominated by bare soil or sparse vegetation now shows a more lush, green landscape. This change suggests potential agricultural development or natural growth in the region."
+      }
+    }
+  },
+  "brasilia2024-r5c6": {
+    "id": "brasilia2024-r5c6",
+    "mudanca": "Clara",
+    "observacao": "Surge uma grande mancha escura na metade superior, mantendo vias e a faixa verde inferior; alteração compatível com cicatriz de queimada.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "fiel",
+        "comentario": "Acerte o incendio, fala sobre danos mas inclui novamente a frase sobre prédios",
+        "texto": "The pre-event image shows a dry , vegetated landscape with distinct crop patterns , while the post-event image shows widespread scorched earth , charred vegetation , and ash-covered terrain , indicating severe wildfire damage Neither image includes buildings , but the environmental changes do not apply due to the lack of buildings"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Omite a mancha escura ao declarar ausência de mudanças.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, maintaining consistent field patterns, vegetation density, and soil texture."
+      },
+      "qwen": {
+        "classe": "parcial",
+        "comentario": "Reconhece escurecimento/redução de cobertura, mas sugere desmatamento ou agricultura sem determinar a causa.",
+        "texto": "Comparing the satellite images, there appears to be a significant reduction in the area covered by green vegetation, indicating a possible increase in deforestation or land use change. The dark brown patches suggest areas that have been cleared or are undergoing agricultural activities, contrasting sharply with the previous image where such changes were less evident."
+      }
+    }
+  },
+  "brasilia2024-r6c3": {
+    "id": "brasilia2024-r6c3",
+    "mudanca": "Sutil",
+    "observacao": "Tem um retangulo central que ficou cinza, mas não consigo verificar mudanças além dessa",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma terremoto, alagamento, detritos e árvores arrancadas sem suporte; há repetição explícita.",
+        "texto": "Earthquake-induced devastation transformed the landscape , submerging previously dry farmland under widespread water coverage , obscuring roads and pathways ; vegetation density decreased , revealing bare soil patches ; vegetation density decreased , revealing bare soil patches ; scattered debris along pathways ; scattered debris and uprooted trees , while scattered debris indicated severe ecological disruption"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma desmatamento e ruptura estrutural ampla; não há suporte para a descrição do polígono como antigo aglomerado denso de prédios destruído.",
+        "texto": "A significant transformation has occurred, with the once-dense urban area now exhibiting widespread deforestation, evident from the stark contrast between the vibrant greenery and the barren patches. Roads and infrastructure remain largely intact, but the surrounding landscape shows clear signs of environmental degradation, including exposed soil and reduced vegetation cover. The central clearing, previously a dense cluster of buildings, now appears fragmented, with visible disruptions to its structural integrity. This dramatic shift underscores the impact of human activity on natural ecosystems, highlighting the urgent need for sustainable development practices."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Inventa datas 2019 e 2023 e expansão residencial/verde, sem evidência fornecida ao modelo.",
+        "texto": "The satellite image on the left, captured in 2019, showcases a predominantly urban landscape with a dense network of roads and buildings. In contrast, the image on the right, taken in 2023, reveals significant changes, including the expansion of green spaces and the development of new residential areas. These transformations underscore the ongoing urbanization and development efforts in the region."
+      }
+    }
+  },
+  "brasilia2024-r6c6": {
+    "id": "brasilia2024-r6c6",
+    "mudanca": "Clara",
+    "observacao": "A faixa de terreno entre a ocupação central e a via à direita escurece bastante, compatível com queima; vias e construções maiores permanecem reconhecíveis.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "fiel",
+        "comentario": "Reconhece escurecimento compatível com queima",
+        "texto": "The pre-event image shows a densely vegetated landscape with intact buildings , while the post-event image shows widespread scorched earth , charred vegetation , and ash-covered terrain , indicating severe environmental disruption despite no structural damage"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Declara estabilidade e omite a grande faixa escurecida.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, indicating stability in the urban landscape, infrastructure layout, and surrounding terrain."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma transformação urbana em rural",
+        "texto": "The satellite image on the left shows a densely populated urban area with numerous buildings and roads, while the image on the right depicts a more rural landscape with fewer structures and larger open spaces. The change in the image suggests a shift from an urban to a rural environment, highlighting the transition in land use and development patterns."
+      }
+    }
+  },
+  "brumadinho2019-r2c1": {
+    "id": "brumadinho2019-r2c1",
+    "mudanca": "Sutil",
+    "observacao": "O traçado do rio e as grandes manchas de mata permanecem; a água aparece mais avermelhada. Não há expansão extensa de água discernível.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma inundação extensa, repete palavras e garante ausência de dano, sem suporte para essa extensão.",
+        "texto": "The pre-event image shows a dry , vegetated landscape with clear roads and sparse vegetation , while the post-event image shows widespread flooding , with water covering large areas of land areas of land cover , indicating severe environmental disruption despite no structural damage"
+      },
+      "rsccm": {
+        "classe": "parcial",
+        "comentario": "Estabilidade das feições maiores é plausível, mas omite a diferença de cor da água; ausência de dano estrutural não é comprovada. ",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, indicating stability in the landscape, no visible structural damage reported, and consistent vegetation coverage maintained."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma expansão urbana e redução de vegetação sem mudança geométrica correspondente; descreve razoavelmente a permanência do curso do rio.",
+        "texto": "Significant changes observed in the landscape, with notable expansion of urban areas and infrastructure development evident. Vegetation coverage appears to have decreased in certain regions, indicating possible deforestation or agricultural expansion. The river's course and surrounding wetlands have remained largely unchanged, preserving natural habitats."
+      }
+    }
+  },
+  "brumadinho2019-r2c2": {
+    "id": "brumadinho2019-r2c2",
+    "mudanca": "Clara",
+    "observacao": "Surge uma faixa marrom larga na borda direita, substituindo áreas antes verdes. A urbanização central mantém o desenho geral. Essa faixa de água corta a imagem inteira",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Interpreta a mudança como incêndio e cinzas, sem evidência causal; contradiz presença/ausência de prédios e repete justificativas.",
+        "texto": "The pre-event image shows a lush , undisturbed landscape with intact buildings , while the post-event image shows widespread scorched earth , charred vegetation , and ash-covered terrain , indicating severe wildfire damage Neither image includes buildings , but the environmental changes do not apply due to the lack of buildings , but the environmental changes do not apply to buildings , as Disaster Level 0 (No Damage) for all structures"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "\tDeclara estabilidade e omite a faixa marrom evidente à direita.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, indicating stability in the landscape, infrastructure, and vegetation patterns."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma expansão urbana/vias e natureza inalterada, omitindo a mudança dominante.",
+        "texto": "Comparing the two satellite images, significant changes are observed in the urban development area, with noticeable expansion of residential and commercial structures. The green spaces, including forests and agricultural fields, appear largely unchanged, maintaining their natural state. The road network, however, shows a marked increase in connectivity, indicating ongoing infrastructure development."
+      }
+    }
+  },
+  "brumadinho2019-r2c3": {
+    "id": "brumadinho2019-r2c3",
+    "mudanca": "Clara",
+    "observacao": "Faixa  de água marrom extensa percorre o vale e substitui cobertura verde, especialmente à direita e atravessando a metade inferior",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "A legenda reconhece parcialmente a faixa marrom sobre áreas anteriormente vegetadas, compatível com a inundação por rejeitos. Entretanto, não caracteriza a faixa marrom e mistura essa observação com menção a incêndio e afirmações sobre ausência de danos que não consigo confirmar.",
+        "texto": "The pre-event image shows a dry , vegetated landscape with scattered clearings , while the post-event image shows widespread flooding , with large areas of land submerged , and a single building remains undamaged (Disaster Level 0) , showing no structural damage , or surrounding water/mud encroachment , confirming Disaster Level 0 (No Damage) for all structures , indicating the wildfire did not impact this specific location"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "clara ausência de mudanças diante da faixa marrom extensa",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, indicating stability in the landscape, infrastructure, and vegetation patterns."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma urbanização e pouca mudança na natureza; omite a faixa marrom dominante.",
+        "texto": "Significant changes are observed in the satellite image, with the area around the town experiencing noticeable development. The town's infrastructure appears to have expanded, with new buildings and roads becoming more prominent. The surrounding green spaces, including fields and forests, show minimal changes, indicating a relatively stable natural environment. The overall landscape suggests ongoing urbanization and development in the region."
+      }
+    }
+  },
+  "brumadinho2019-r3c1": {
+    "id": "brumadinho2019-r3c1",
+    "mudanca": "Sutil",
+    "observacao": "Feições de mata, campos, vias e edificações mantêm o desenho; rio na borda superior muda de tom",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma terremoto, fissuras e colapsos sem evidência identificável; repetição e contradição sobre danos.",
+        "texto": "Earthquake-induced ground fissures , and vegetation , transforming lush green patches into widespread brown earth , with visible cracks and collapses , while two others remain undamaged , showing no structural damage or collapse , cracks , or collapses , maintaining Disaster Level 0 status amid widespread environmental disruption"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma inundação significativa sobre solo seco, poderia até considerar por se considerar de brumadinho, mas visualmente pela imagem só consigo ver a tonalidade marrom",
+        "texto": "The post-event image reveals significant flooding, with water visibly encroaching upon previously dry land, altering the landscape's texture, while the pre-event image displayed intact agricultural plots and forested areas, indicating no prior inundation."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma desmatamento e obras novas sem evidência geométrica clara.",
+        "texto": "Significant changes are observed in the landscape, with noticeable deforestation in the central area, indicating potential environmental degradation. The area appears to have undergone significant development, as evidenced by the presence of new roads and buildings in the vicinity. The overall greenery has decreased, suggesting a shift towards urbanization and industrial activities."
+      }
+    }
+  },
+  "brumadinho2019-r3c3": {
+    "id": "brumadinho2019-r3c3",
+    "mudanca": "Sutil",
+    "observacao": "Uma parcela na parte superior central passa de verde a faixas claras de solo exposto. As vias e a maior parte da mata mantêm a geometria. O par não estabelece a causa dessa alteração localizada.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma incêndio severo, cinzas e queima generalizada, sem correspondência com a alteração localizada da parcela. Também contradiz a própria descrição de construções.",
+        "texto": "The pre-event image shows a lush , undisturbed landscape with intact buildings , while the post-event image shows widespread scorched earth , charred vegetation , and ash-covered terrain , indicating severe wildfire damage Neither image includes buildings , but the environmental changes do not apply to buildings , but the landscape changes do not apply to structures , indicating the wildfire did not impact this specific location"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Declara ausência de mudanças discerníveis e omite a parcela que passa de verde para solo exposto.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, maintaining consistent patterns of agricultural fields, forested areas, and water bodies."
+      },
+      "qwen": {
+        "classe": "parcial",
+        "comentario": "A referência a áreas agrícolas é parcialmente compatível com a parcela alterada, mas a transformação geral de floresta em área desenvolvida, com novas vias e edificações, não é sustentada pelo par.",
+        "texto": "The satellite image on the left shows a dense forest area with patches of greenery interspersed with darker, possibly shaded areas. In contrast, the image on the right reveals a more developed landscape with visible roads, buildings, and agricultural fields, indicating human activity and infrastructure."
+      }
+    }
+  },
+  "brumadinho2019-r4c2": {
+    "id": "brumadinho2019-r4c2",
+    "mudanca": "Sem mudança aparente relevante",
+    "observacao": "O traçado do rio, as parcelas, as vias e a mata mantêm a configuração geral. Há diferenças tonais discretas, sem expansão extensa de água discernível. Não é possível garantir ausência de alterações menores nesta resolução.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma inundação generalizada ocultando grandes áreas e ausência de danos estruturais, sem suporte suficiente neste recorte.",
+        "texto": "The pre-event image shows a lush , undisturbed landscape with intact buildings , while the post-event image shows widespread flooding , with expanded water coverage obscuring large areas of land features , indicating severe environmental disruption despite no structural damage"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Descreve avanço significativo de água sobre terra antes seca, que não é discernível na comparação deste par.",
+        "texto": "The post-event image reveals significant flooding, with water visibly encroaching upon previously dry land, altering the landscape's texture, while the pre-event image displayed intact agricultural fields and dense greenery, indicating no prior inundation."
+      },
+      "qwen": {
+        "classe": "parcial",
+        "comentario": "Reconhece que o curso do rio permanece semelhante, mas acrescenta expansão agrícola e novas construções que não são verificáveis no par.",
+        "texto": "Comparing the satellite images, there appears to be a noticeable increase in the green area, likely indicating the expansion of agricultural land or the growth of vegetation. The river's course remains largely unchanged, suggesting minimal alterations in the natural landscape. However, the presence of new structures or buildings in the urban areas suggests human activity and development."
+      }
+    }
+  },
+  "brumadinho2019-r4c3": {
+    "id": "brumadinho2019-r4c3",
+    "mudanca": "Sutil",
+    "observacao": "Percebo um pouco de mudança na tonalidade do rio, tirando isso sem mudanças, algumas areas mudaram de tonalidade podendo ser inundação",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "É possível que a mudança de tonalidade em alguns locais sejam inundação perto do rio. Mas o resto se segue igual",
+        "texto": "The pre-event image shows a dry , vegetated landscape with a distinct dirt path , while the post-event image shows widespread flooding , with large areas of land submerged in dark areas , and altered terrain texture , indicating severe ecological disruption despite no structural damage"
+      },
+      "rsccm": {
+        "classe": "parcial",
+        "comentario": "Estabilidade é compatível com o par.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, indicating stability in the area's infrastructure, vegetation patterns, and land use."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "A imagem de satélite à esquerda mostra uma área urbana densamente povoada com numerosas construções e estradas, enquanto a imagem à direita apresenta uma paisagem mais rural, com menos estruturas e espaços abertos maiores. A transição de áreas urbanas para rurais é evidente, com o verde e as paisagens naturais tornando-se mais proeminentes na imagem à direita.",
+        "texto": "The satellite image on the left shows a densely populated urban area with numerous buildings and roads, while the image on the right displays a more rural landscape with fewer structures and larger open spaces. The transition from urban to rural areas is evident, with the greenery and natural landscapes becoming more prominent in the right image."
+      }
+    }
+  },
+  "jacui2025-r1c1": {
+    "id": "jacui2025-r1c1",
+    "mudanca": "Clara",
+    "observacao": "A água avançou sobre os campos à direita, cobrindo áreas antes expostas. As construções à esquerda continuam reconhecíveis",
+    "modelos": {
+      "chg2cap": {
+        "classe": "fiel",
+        "comentario": "Não é possível ter certeza dos danos",
+        "texto": "The pre-event image shows a dry , vegetated landscape with clear roads and sparse vegetation , while the post-event image shows widespread browning of vegetation , indicating severe environmental disruption No structural damage is observed , as the area is now partially obscured by rising floodwaters , indicating severe environmental disruption despite no structural damage"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Não é possível ter certeza dos danos",
+        "texto": "The post-event image reveals significant flooding, with water visibly encroaching upon residential areas, submerging parts of the landscape, and altering the terrain's appearance. Pre-event imagery showed intact infrastructure, dry land, and clear demarcations of agricultural plots, whereas the post-event scene exhibits widespread inundation, disrupted roadways, and potential damage to buildings."
+      },
+      "qwen": {
+        "classe": "fiel",
+        "comentario": "Descreve uma transformação de área urbana em rural, mas a mudança principal é o avanço da água. A ocupação urbana permanece reconhecível.",
+        "texto": "The satellite image on the left shows a densely populated urban area with numerous buildings and streets, while the image on the right depicts a more rural landscape with fields and fewer structures. The change suggests a shift from an urban to a predominantly agricultural setting."
+      }
+    }
+  },
+  "jacui2025-r1c3": {
+    "id": "jacui2025-r1c3",
+    "mudanca": "Sem mudança aparente relevante",
+    "observacao": "Estrada, vegetação e clareiras mantêm posições semelhantes. Percebo variação de tonalidade, sem uma transformação importante claramente visível.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Descreve erupção vulcânica e destruição extensa, sem mudanças visíveis que sustentem isso.",
+        "texto": "Volcanic eruption alters landscape , transforming lush green fields into scorched earth , with pre-event vibrant vegetation replaced by dark brown patches , and altering terrain contours , indicating complete ecological disruption"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Não foram observadas mudanças discerníveis entre as imagens de satélite anteriores e posteriores ao evento, mantendo-se padrões consistentes de vegetação, alinhamento da estrada e feições do terreno ao redor",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, maintaining consistent vegetation patterns, road alignment, and surrounding terrain features."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Descreve uma transformação de área urbana em rural, mas a mudança principal é o avanço da água. A ocupação urbana permanece reconhecível.",
+        "texto": "The satellite image on the left shows a dense forest with a few scattered buildings and a road running through it. In contrast, the image on the right reveals significant changes, including the clearing of a large area of forest, the construction of a new road, and the presence of additional buildings, indicating human activity and development in the region."
+      }
+    }
+  },
+  "jacui2025-r2c1": {
+    "id": "jacui2025-r2c1",
+    "mudanca": "Clara",
+    "observacao": "Grande parte dos campos ficou coberta por água. Algumas faixas de vegetação permanecem expostas. ",
+    "modelos": {
+      "chg2cap": {
+        "classe": "fiel",
+        "comentario": "Identifica a inundação",
+        "texto": "The pre-event image shows a dry , vegetated landscape with clear pathways , while the post-event image shows widespread flooding , with expanded water coverage submerging previously dry land , and altered land contours , indicating severe environmental disruption despite no structural damage"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Identifica a inundação",
+        "texto": "The post-event image reveals significant flooding, with widespread inundation of previously dry land, while the pre-event image displayed intact agricultural fields and sparse vegetation. Notably, the post-event scene exhibits waterlogged areas, disrupted soil patterns, and altered terrain contours, indicating severe water accumulation. No structural damage is observed, but environmental disruption is evident through the transformation of dry land into waterlogged zones."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Percebe a mudança de verde para marrom, mas deixa de identificar a água e sugere mudança de uso do solo, omitindo a transformação principal.",
+        "texto": "The satellite image on the left displays a predominantly green landscape with patches of brown, indicating agricultural fields and possibly some forested areas. In contrast, the image on the right shows a more uniform brown area, suggesting a significant change in land use or vegetation cover."
+      }
+    }
+  },
+  "jacui2025-r2c2": {
+    "id": "jacui2025-r2c2",
+    "mudanca": "Clara",
+    "observacao": "A água se espalhou para além das duas margens do rio, cobrindo campos e chegando ao entorno da ocupação à direita.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "Reconhece a inundação, mas simplifica o antes como terreno seco, apesar do rio já existir, e afirma ausência de danos não verificável.",
+        "texto": "The pre-event image shows a dry , vegetated landscape with distinct brown patches and a visible road , while the post-event image shows widespread flooding , with expanded water coverage submerging previously dry land , indicating severe environmental disruption despite no structural damage"
+      },
+      "rsccm": {
+        "classe": "parcial",
+        "comentario": "Reconhece a inundação e a mudança das margens; menciona danos residenciais como possibilidade. Mas coloca adição de construções",
+        "texto": "The post-event image reveals significant flooding, submerging previously dry land, while the pre-event image shows intact infrastructure, dry terrain, and clear waterways. Notable changes include widespread inundation, altered river boundaries, and potential damage to nearby residential areas."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Reconhece a inundação, mas simplifica o antes como terreno seco, apesar do rio já existir, e afirma ausência de danos não verificável.",
+        "texto": "Significant changes are observed in the urban landscape, with the addition of numerous buildings and infrastructure developments along the riverbanks. Vegetation coverage appears to have increased in certain areas, potentially indicating reforestation efforts or natural growth. The river itself remains largely unchanged, maintaining its course and width."
+      }
+    }
+  },
+  "jacui2025-r2c3": {
+    "id": "jacui2025-r2c3",
+    "mudanca": "Clara",
+    "observacao": "A água avançou na faixa inferior, perto do rio. A estrada diagonal e a maior parte da ocupação continuam reconhecíveis. A mudança é localizada, mas visível.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Omite o avanço da água e afirma detritos sobre a estrada",
+        "texto": "The pre-event image shows a densely forested area with intact buildings , while the post-event image shows significant changes: the road is now partially obscured by debris , and altered terrain contours , indicating severe environmental disruption despite no structural damage"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "A estabilidade urbana é plausível, mas dizer que não há mudanças omite o avanço de água observad",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, indicating stability in the urban landscape, infrastructure layout, and surrounding vegetation."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Descreve expansão urbana e estabilidade da água, sem representar a mudança visível na borda inferior.",
+        "texto": "Significant changes observed in the satellite image include the expansion of urban infrastructure, noticeable by the increase in buildings and roads. Vegetation appears to have been maintained, with no significant deforestation evident. The presence of water bodies, such as rivers or lakes, remains consistent, indicating no major alterations in natural landscapes."
+      }
+    }
+  },
+  "jacui2025-r2c4": {
+    "id": "jacui2025-r2c4",
+    "mudanca": "Clara",
+    "observacao": "A água avançou sobre campos na parte inferior e à direita. As vias e os terrenos mais afastados mantêm o desenho geral; não consigo confirmar interrupções nas estradas.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "fiel",
+        "comentario": "Reconhece a expansão da água",
+        "texto": "The pre-event image shows a rural landscape with intact buildings , clear roads , and a small white building , while the post-event image shows widespread flooding , with expanded water coverage obscuring parts of the landscape , indicating localized destruction of the impact of the disaster"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma ausência de mudanças e omite o avanço da água.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, maintaining consistent land use patterns, vegetation density, and infrastructure layout."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Sugere expansão agrícola, novas construções e alterações nas vias sem apoio claro, deixando de descrever a inundação.",
+        "texto": "Significant changes observed in the landscape, including the expansion of agricultural fields, the construction of new buildings, and the alteration of road networks. Vegetation patterns have shifted, with some areas appearing denser, while others show signs of deforestation. The urban area has grown, with more residential structures and infrastructure visible."
+      }
+    }
+  },
+  "jacui2025-r3c1": {
+    "id": "jacui2025-r3c1",
+    "mudanca": "Clara",
+    "observacao": "A água passou a ocupar grandes áreas antes verdes ou expostas, deixando vegetação isolada. A ponte continua visivel",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "Reconhece a inundação, mas atribui a causa a furacão sem suporte e repete a informação sobre expansão da água.",
+        "texto": "Hurricane-induced flooding transformed the landscape , submerging previously dry land under expanded water coverage , obscuring previously visible pathways , and expanding water coverage across previously dry areas , indicating severe environmental disruption despite the absence of buildings"
+      },
+      "rsccm": {
+        "classe": "parcial",
+        "comentario": "Reconhece a inundação, mas afirma mudança do curso do rio quando o que consigo observar é expansão da área coberta por água.",
+        "texto": "The post-event image reveals significant flooding, with water encroaching upon previously dry land, submerging parts of the landscape, and altering the river's course, while the pre-event image displayed a dry, intact terrain, free from water intrusion."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Descreve aumento de vegetação e construções, omitindo a expansão dominante da água.",
+        "texto": "Comparing the two satellite images, there appears to be a noticeable increase in the greenery within the rural area, indicating potential agricultural expansion or natural growth. The road network remains largely unchanged, suggesting consistent transportation infrastructure. However, the presence of additional structures or buildings in the vicinity of the road suggests human activity and development."
+      }
+    }
+  },
+  "jacui2025-r3c2": {
+    "id": "jacui2025-r3c2",
+    "mudanca": "Clara",
+    "observacao": "A água aumentou nas margens e sobre partes, reduzindo a vegetação exposta. ",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "Reconhece a inundação, mas descreve um único prédio em uma área com várias construções e garante ausência de danos.",
+        "texto": "The pre-event image shows a lush , undisturbed landscape with a single intact building , while the post-event image shows widespread flooding , with expanded water coverage submerging previously dry land , and altered land contours , indicating severe environmental disruption despite the absence of structural damage"
+      },
+      "rsccm": {
+        "classe": "parcial",
+        "comentario": "Reconhece o avanço da água, mas não consigo confirmar que houve mudança do curso do rio, em vez de ampliação da área inundada.",
+        "texto": "The post-event image reveals significant flooding, with water visibly encroaching upon residential areas, submerging parts of the landscape, and altering the river's course, compared to the pre-event image where the river's boundaries were more defined, and the surrounding terrain showed no signs of inundation."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Menciona margens alteradas, mas atribui a transformação a expansão urbana e obras e não descreve o aumento de água como mudança principal.",
+        "texto": "Significant changes observed in the satellite image reveal substantial urban expansion, with numerous new buildings and infrastructure developments evident. The river's banks appear to have been altered, possibly due to construction or natural erosion, indicating ongoing development activities. Vegetation coverage in the surrounding areas has been reduced, suggesting possible deforestation or land reclamation efforts."
+      }
+    }
+  },
+  "jacui2025-r3c4": {
+    "id": "jacui2025-r3c4",
+    "mudanca": "Clara",
+    "observacao": " Surgiram faixas de água entre vegetação e parcelas na metade superior, próximas ao rio. A parte inferior mantém uma configuração semelhante. ",
+    "modelos": {
+      "chg2cap": {
+        "classe": "fiel",
+        "comentario": "Reconhece água sobre terrenos antes secos",
+        "texto": "The pre-event image shows a dry , vegetated landscape with intact buildings , while the post-event image shows widespread flooding , with water covering previously dry land areas , indicating severe ground displacement No structural collapses , or scorching are observed , indicating limited structural damage to the single building remains undamaged , maintaining its original form and roofing integrity , with no visible cracks , or collapses , confirming Disaster Level 0 (No Damage) for all structures"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Reconhece a inundação",
+        "texto": "The post-event image reveals significant flooding, with water visibly encroaching upon previously dry land, submerging portions of the landscape, and altering the terrain's appearance. Vegetation appears disrupted, with patches of greenery now interspersed with muddy expanses, indicating severe inundation. Structures near the water's edge show signs of damage, with some buildings partially obscured by floodwaters, highlighting the disaster's impact on infrastructure. Roads and pathways are partially submerged, disrupting connectivity and access within the affected area."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Descreve novos prédios e estabilidade da natureza, omitindo a mudança de água na metade superior.",
+        "texto": "Comparing the satellite images, there appears to be a noticeable increase in the number of buildings and structures within the urban area. The greenery, including fields and forests, remains largely unchanged, indicating a stable natural landscape. The overall layout of the area suggests ongoing development and urban expansion."
+      }
+    }
+  },
+  "jacui2025-r4c1": {
+    "id": "jacui2025-r4c1",
+    "mudanca": "Clara",
+    "observacao": "Quase toda a área central de campos ficou coberta por água. Algumas faixas de árvores e terrenos nas bordas continuam expostos.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "\tReconhece água sobre campos, mas acrescenta furacão e detritos sem evidência suficiente",
+        "texto": "Hurricane-induced flooding transformed the landscape , submerging previously dry farmland under murky brown waters , obscuring dirt pathways , and scattering debris across previously dry land , obscuring pathways and altering terrain visibility"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Descreve a transformação de campos antes expostos em área inundada, sem acrescentar danos estruturais específicos.",
+        "texto": "The post-event image reveals significant flooding, with water visibly encroaching upon previously dry land, altering the landscape's texture, while the pre-event image shows a dry, segmented agricultural area, with no signs of water intrusion."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "\tInterpreta a mudança como urbanização e novas vias, em vez de inundação.",
+        "texto": "Significant changes are observed in the landscape, with noticeable alterations in the distribution of vegetation and land use. The area appears to have undergone significant development, with the transformation of agricultural fields into more urbanized areas. The presence of new roads and infrastructure indicates substantial human activity and development in the region."
+      }
+    }
+  },
+  "jacui2025-r4c2": {
+    "id": "jacui2025-r4c2",
+    "mudanca": "Clara",
+    "observacao": "Há avanço de água no canto superior esquerdo. No restante, ruas, construções e campos mantêm o desenho geral.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma incêndio extenso, ausência de construções e dano zero de forma contraditória, sem descrever a mudança de água.",
+        "texto": "The pre-event image shows a lush , undisturbed forest with intact buildings , while the post-event image shows widespread scorched earth , charred vegetation , and ash-covered terrain , indicating severe wildfire damage Despite the absence of buildings , the environmental changes , with no visible structural damage , cracks , or collapses , maintaining Disaster Level 0 (No Damage) status The surrounding landscape displays extensive burn scars , with no visible cracks , or collapses are observed , indicating the wildfire did not impact this location"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "A estabilidade descreve boa parte da imagem, mas a afirmação de nenhuma mudança omite a água nova no canto superior esquerdo.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, indicating stability in the urban layout, infrastructure, and surrounding greenery."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma transformação urbana em rural",
+        "texto": "The satellite image on the left shows a densely populated urban area with numerous buildings and roads, while the image on the right depicts a more rural setting with fewer structures and larger open spaces. The transition from urban to rural areas is evident, with the left image highlighting the concentration of residential and commercial properties, whereas the right image showcases agricultural fields and less developed land."
+      }
+    }
+  },
+  "jacui2025-r4c3": {
+    "id": "jacui2025-r4c3",
+    "mudanca": "Sutil",
+    "observacao": "No canto inferior esquerdo, é possível ver inundação do rio, o resto segue igual, com algumas mudanças de áreas mais escuras",
+    "modelos": {
+      "chg2cap": {
+        "classe": "indeterminavel",
+        "comentario": "Não consigo confirmar a inundação generalizada nem a ausência de dano estrutural. O texto também repete palavras.",
+        "texto": "The pre-event image shows a lush , undisturbed landscape with clear roads , and a visible road , while the post-event image shows widespread flooding , with large areas of land areas of land cover , indicating severe environmental disruption despite no structural damage"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Não reconhece o lago",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, maintaining consistent land use patterns, infrastructure placement, and vegetation density."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "A instalação e as vias descritas como novas já têm correspondentes na imagem anterior. Não vejo a grande transformação urbana afirmada.",
+        "texto": "The satellite image on the left shows a rural area with scattered buildings, fields, and a large body of water. In contrast, the image on the right reveals significant changes, including the construction of a large industrial facility, the expansion of a road network, and the development of additional buildings, indicating a transformation in the landscape."
+      }
+    }
+  },
+  "jacui2025-r4c4": {
+    "id": "jacui2025-r4c4",
+    "mudanca": "Clara",
+    "observacao": "ampos, construções e a área escura central continuam reconhecíveis, Parece que tem uma expansão de água para direita",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma terremoto, oito construções e nível de dano zero sem suporte e mistura dano ambiental severo com ausência de danos.",
+        "texto": "The pre-event image shows a lush , undisturbed landscape with intact buildings , while the post-event image shows widespread browning and patchy vegetation , indicating severe environmental damage However , all 8 buildings remain at Disaster Level 0 (No Damage) The disaster level remains 0 (No Damage) is uniformly applied to the landscape , indicating the earthquake caused no observable damage to infrastructure or natural features remaining"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Não parece que a vegetação e a acumulação de água ficaram inalteradas.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, maintaining consistent vegetation patterns, soil textures, and water accumulation levels."
+      },
+      "qwen": {
+        "classe": "parcial",
+        "comentario": "Reconhece o escurecimento e apresenta encharcamento como possibilidade, mas amplia a interpretação para mudanças de uso do solo ",
+        "texto": "Significant changes are observed in the landscape, with the area previously covered in green vegetation now predominantly displaying dark, possibly waterlogged, terrain. The transition from green to dark suggests a shift in land use or natural processes, potentially indicating a change in the ecosystem or agricultural practices."
+      }
+    }
+  },
+  "pantanal2024-controle-r3c3": {
+    "id": "pantanal2024-controle-r3c3",
+    "mudanca": "Sutil",
+    "observacao": "Algumas mudanças nos contornos e um \"buraco\" surge no meio da foto",
+    "modelos": {
+      "chg2cap": {
+        "classe": "indeterminavel",
+        "comentario": "Percebi aumento em algumas partes de água, e a vegetação mais \"cinza\" mas não consigo afirmar o mesmo da legenda",
+        "texto": "The pre-event image shows a lush , undisturbed landscape with intact buildings , while the post-event image shows widespread scorched earth , charred vegetation , and ash-covered terrain , indicating severe wildfire damage Neither image includes buildings , but the environmental changes do not apply to buildings , but the landscape transition from vibrant to a uniformly flooded area to a uniformly flooded environment , with no visible damage , indicating severe ecological disruption despite the absence of structural damage"
+      },
+      "rsccm": {
+        "classe": "indeterminavel",
+        "comentario": "Estabilidade é compativel já que não vejo mudanças drasticas",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, maintaining consistent vegetation patterns, water coverage, and landforms."
+      },
+      "qwen": {
+        "classe": "indeterminavel",
+        "comentario": "Interpreta a diferença tonal como redução importante de vegetação/desmatamento",
+        "texto": "The satellite image on the left shows a significant increase in green vegetation, indicating a possible expansion of agricultural land or forest growth. In contrast, the image on the right displays a notable decrease in green areas, suggesting a reduction in vegetation, possibly due to deforestation or land degradation."
+      }
+    }
+  },
+  "pantanal2024-controle-r3c4": {
+    "id": "pantanal2024-controle-r3c4",
+    "mudanca": "Sutil",
+    "observacao": "Mudança na vegetação, parece que existe menos vegetação e menos verde",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma furacão, erosão e destroços sem suporte; repete expansão de água.",
+        "texto": "Hurricane-induced flooding expanded significantly , submerging previously dry land adjacent to the waterbody , expanding water coverage across previously dry land , eroding shoreline boundaries , and scattering debris across the terrain"
+      },
+      "rsccm": {
+        "classe": "indeterminavel",
+        "comentario": "Parece similar, mas da pra notar algumas diferenças",
+        "texto": "The post-event image reveals no discernible changes compared to the pre-event scene, maintaining the same landscape features, including the river's course, vegetation patterns, and surrounding terrain."
+      },
+      "qwen": {
+        "classe": "fiel",
+        "comentario": "Afirma redução de vegetação e possível desmatamento baseada em diferenças tonais;",
+        "texto": "The satellite image on the left shows a significant increase in green vegetation, indicating a possible expansion of agricultural land or forest growth. In contrast, the image on the right displays a noticeable decrease in green areas, suggesting a reduction in vegetation, possibly due to deforestation or land degradation."
+      }
+    }
+  },
+  "pantanal2024-r2c1": {
+    "id": "pantanal2024-r2c1",
+    "mudanca": "Clara",
+    "observacao": "Cobertura antes verde passa a marrom/acinzentada em grande parte do recorte; a textura da vegetação permanece parcialmente reconhecível. Mudança compatível com queima",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "Identifica mudança compatível com incêndio e a frase sobre ausência de prédios é incoerente.",
+        "texto": "The pre-event image shows a lush , undisturbed landscape with scattered brown patches , while the post-event image shows widespread scorched earth , charred vegetation , and ash-covered terrain , indicating severe wildfire damage Neither image includes buildings , but the environmental changes do not apply due to the lack of buildings"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Reconhece alteração, mas a chama de inundação e expansão de água sem suporte visual.",
+        "texto": "The post-event image reveals significant environmental disruption, with widespread flooding evident through expanded water coverage, altered terrain textures, and disrupted vegetation patterns, compared to the pre-event image which displayed intact landforms, dry conditions, and stable vegetation distribution."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Reconhece a mudança de cor, mas inventa horários manhã/noite e atribui a diferença à iluminação sem metadados que sustentem isso.",
+        "texto": "The satellite image on the left, captured in the early morning, reveals a lush, green landscape with patches of darker green vegetation, indicative of dense foliage. In contrast, the image on the right, taken during the evening, showcases a more subdued, reddish-brown hue, suggesting a transition from daylight to night, with less vegetation visible."
+      }
+    }
+  },
+  "pantanal2024-r2c3": {
+    "id": "pantanal2024-r2c3",
+    "mudanca": "Clara",
+    "observacao": "Ampla passagem de vegetação verde para marrom/acinzentada",
+    "modelos": {
+      "chg2cap": {
+        "classe": "fiel",
+        "comentario": "Identifica alteração compatível com queima, mas acrescenta cinzas e nega relevância por ausência de edifícios.",
+        "texto": "The pre-event image shows a lush , undisturbed forest with scattered clearings , while the post-event image shows widespread scorched earth , charred vegetation , and ash-covered terrain , indicating severe wildfire damage Neither image includes buildings , but the environmental changes do not apply due to the lack of buildings"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Atribui erupção e depósitos de cinza vulcânica sem evidência",
+        "texto": "The post-event image reveals significant volcanic ash deposits, obscuring portions of the landscape, compared to the pre-event image which showed clear, undisturbed terrain. Vegetation density appears reduced in affected areas, indicating potential damage from the eruption. No structural damage is visible, as no buildings were present in either image. The contrast highlights the immediate environmental impact of the volcanic activity."
+      },
+      "qwen": {
+        "classe": "parcial",
+        "comentario": "Descreve cores, mas inventa horários e explica como passagem do dia para a tarde, sem evidência temporal fornecida.",
+        "texto": "The satellite image on the left, captured in the early morning, reveals a predominantly green landscape with patches of darker green, indicating dense vegetation. In contrast, the image on the right, taken during the late afternoon, shows a more varied terrain with patches of brown and green, suggesting a transition from daylight to evening. The change in lighting and shadowing highlights the dynamic nature of the landscape, with the early morning light casting longer shadows and illuminating the greenery more prominently."
+      }
+    }
+  },
+  "pantanal2024-r2c4": {
+    "id": "pantanal2024-r2c4",
+    "mudanca": "Clara",
+    "observacao": "Vegetação no topo e nas bordas passa a marrom; a forma central arredondada permanece reconhecível e mais verde",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma furacão, inundação e estrada central sem suporte identificável.",
+        "texto": "Hurricane-induced flooding expanded significantly , submerging previously dry land adjacent to the central road , darkening vegetation due to saturation , and altering terrain contours , indicating severe ecological disruption"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Interpreta a alteração como inundação; a mudança predominante observável é da aparência da vegetação.",
+        "texto": "The post-event image reveals significant flooding, with water visibly encroaching upon previously dry land, altering the landscape's texture, while the pre-event image displayed a dry, segmented terrain, free from water accumulation."
+      },
+      "qwen": {
+        "classe": "parcial",
+        "comentario": "Reconhece menor cobertura verde na imagem posterior; desmatamento e mudança de uso são hipóteses que o par não estabelece.",
+        "texto": "The satellite image on the left shows a significant increase in vegetation coverage, particularly in the central and eastern regions, indicating potential agricultural expansion or natural growth. In contrast, the image on the right reveals a notable decrease in green areas, suggesting deforestation or land degradation in the same regions."
+      }
+    }
+  },
+  "pantanal2024-r3c2": {
+    "id": "pantanal2024-r3c2",
+    "mudanca": "Clara",
+    "observacao": "Grande parte da cobertura verde escurece/avermelha, preservando algumas faixas verdes; aspecto compatível com queimada.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "fiel",
+        "comentario": "Identifica a mudança de vegetação compatível com queima, mas exagera ao afirmar erradicação da folhagem e destruição ecológica completa.",
+        "texto": "Wildfire devastates forested area , transforming lush greenery into scorched earth ; pre-event imagery shows dense vegetation and intact terrain , while post-event scenes display widespread charring , ash-covered terrain , and eradicated foliage , indicating complete ecological disruption"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma expansão de água e empoçamento sem suporte visual suficiente.",
+        "texto": "The post-event image reveals significant flooding, with water visibly encroaching upon previously dry land, while the pre-event image shows a dry, undisturbed landscape. The contrast highlights the dramatic impact of the disaster, with water visibly pooling in low-lying areas, altering the terrain's appearance."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Inventa horários e atribui a mudança a uso agrícola; não caracteriza corretamente a passagem de verde para marrom.",
+        "texto": "The satellite image on the left, captured in the early morning, reveals a vast expanse of dark green, indicating dense forest cover. In contrast, the image on the right, taken during the afternoon, shows a significant portion of the area transitioning to a lighter green, suggesting the presence of agricultural land. This change in vegetation patterns highlights the dynamic nature of the landscape, with different land uses occupying varying sections of the region."
+      }
+    }
+  },
+  "riobonito2025-r1c3": {
+    "id": "riobonito2025-r1c3",
+    "mudanca": "Sem mudança aparente relevante",
+    "observacao": "Campos, vegetação e caminhos com geometria quase idêntica;",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "Estabilidade geral é plausível, mas contagem de 20 edifícios, nível de dano e terremoto não têm suporte; repete afirmações sobre lama/colapso.",
+        "texto": "The pre-event and post-event images show no noticeable changes , confirming all 20 buildings remain at Disaster Level 0 (No Damage) Structures display no visible cracks , collapses , or water/mud encroachment Vegetation density and terrain appear unchanged , with no signs of collapse , or water/mud encroachment The scene retains its original layout , indicating the earthquake caused zero observable impact on the natural environment"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Fala que não mudou nada!",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, indicating stability in the agricultural landscape, no visible flooding or structural damage detected, consistent field patterns remain intact."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Expansão verde e redução de campos marrons não se distinguem claramente; mudanças de uso não demonstradas. ",
+        "texto": "Comparing the two satellite images, there appears to be a noticeable increase in the green area, indicating a possible expansion of agricultural land or forestation. The brown patches, which likely represent fields or barren land, seem to have decreased in size, suggesting either a reduction in agricultural activity or a shift in land use. The overall landscape remains largely unchanged, with no significant urban development or infrastructure visible."
+      }
+    }
+  },
+  "riobonito2025-r2c2": {
+    "id": "riobonito2025-r2c2",
+    "mudanca": "Sem mudança aparente relevante",
+    "observacao": "Não identifiquei mudanças visualmente relevantes entre as duas imagens deste recorte. Essa observação não permite confirmar ausência de danos menores que a resolução da imagem.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "Reconhece a estabilidade geral que observei, mas acrescenta contagem de 20 construções, certificação de dano zero e menção a incêndio que não consigo confirmar neste par.",
+        "texto": "The pre-event and post-event images show no noticeable changes , confirming all 20 buildings remain at Disaster Level 0 (No Damage) Infrastructure , including roads and vegetation , appears unchanged , with no visible alterations , indicating the wildfire did not impact the site All buildings maintain their original form , with no visible cracks , or collapses The disaster level remains uniformly at 0 (No Damage) for all structures , indicating the area escaped significant impact on infrastructure"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Fala que não mudou nada!",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, indicating stability in the landscape, no visible structural damage, and consistent vegetation coverage."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma aumento de vegetação e redução das áreas agrícolas, mudanças que não identifiquei neste par.",
+        "texto": "Comparing the two satellite images, there appears to be a noticeable increase in the green area, indicating a possible expansion of vegetation or forestation. The brown patches, which likely represent agricultural land, seem to have decreased in size, suggesting a shift towards more natural or less cultivated land. This change could be attributed to various factors such as reforestation efforts, agricultural practices, or natural environmental changes."
+      }
+    }
+  },
+  "riobonito2025-r3c3": {
+    "id": "riobonito2025-r3c3",
+    "mudanca": "Sem mudança aparente relevante",
+    "observacao": "Não identifiquei mudanças visualmente relevantes entre as duas imagens deste recorte. Essa observação não permite confirmar ausência de danos menores que a resolução da imagem.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "Reconhece a ausência de mudanças perceptíveis, mas afirma que 20 construções estão sem danos e menciona incêndio, detalhes que não consigo confirmar pelas imagens.",
+        "texto": "The pre-event and post-event images show no noticeable changes , confirming all 20 buildings remain at Disaster Level 0 (No Damage) Structures display no visible burn marks , collapses , or water/mud encroachment Vegetation density and terrain appear unchanged , with no signs of collapse , or water/mud encroachment The scene retains its original configuration , indicating the wildfire did not impact this specific location"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Descreve estabilidade da paisagem e dos campos, compatível com a ausência de mudanças relevantes que observei. Não interpreto isso como comprovação de ausência de danos pequenos.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, indicating stability in the landscape, no visible structural damage reported, and consistent field patterns maintained."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Descreve expansão urbana e conversão de área agrícola em área desenvolvida, mas não identifiquei essa transformação entre as imagens.",
+        "texto": "The satellite image on the left shows a rural area with fields and a small village, while the image on the right depicts a more urbanized landscape with clusters of buildings and infrastructure. The change appears to be a significant shift from agricultural land to developed areas, indicating urban expansion."
+      }
+    }
+  },
+  "riobonito2025-r3c4": {
+    "id": "riobonito2025-r3c4",
+    "mudanca": "Sem mudança aparente relevante",
+    "observacao": "Não identifiquei mudanças visualmente relevantes entre as duas imagens deste recorte. Essa observação não permite confirmar ausência de danos menores que a resolução da imagem.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma incêndio devastador, carbonização e cinzas, enquanto não identifiquei mudanças relevantes neste par.",
+        "texto": "Wildfire devastates rural landscape , transforming lush greenery into charred remnants ; pre-event imagery shows intact vegetation and intact terrain , while post-event scenes display widespread charring , blackened tree remnants , and ash-covered terrain , indicating complete ecological disruption"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "A descrição de estabilidade dos campos, da vegetação e da infraestrutura corresponde ao que observei nas imagens.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, maintaining consistent field patterns, vegetation density, and infrastructure layout."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma mudanças significativas nas culturas, expansão de áreas cultivadas e alterações de estruturas ou vias, que não identifiquei neste par.",
+        "texto": "Comparing the two satellite images, significant changes are observed in the agricultural fields, with noticeable shifts in crop patterns and land use. The green areas, indicative of crops, appear to have expanded, while some previously visible structures and roads have either been obscured or altered. The overall landscape suggests ongoing agricultural activities and possibly new developments in the region."
+      }
+    }
+  },
+  "riobonito2025-r4c2": {
+    "id": "riobonito2025-r4c2",
+    "mudanca": "Sem mudança aparente relevante",
+    "observacao": "Não identifiquei mudanças visualmente relevantes entre as duas imagens deste recorte. Essa observação não permite confirmar ausência de danos menores que a resolução da imagem.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Descreve queima generalizada, vegetação carbonizada e cinzas, mudanças que não observei. A afirmação posterior de ausência de impacto não resolve essa contradição.",
+        "texto": "The pre-event image shows a lush , undisturbed landscape with intact buildings , while the post-event image shows widespread scorched earth , charred vegetation , and ash-covered terrain , indicating severe wildfire damage No structural damage , collapses , or water/mud encroachment are observed , indicating the wildfire did not impact this specific location"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Descreve estabilidade da paisagem agrícola e da vegetação, compatível com a ausência de mudanças relevantes que observei. A conclusão se limita às alterações discerníveis na imagem.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, indicating stability in the agricultural landscape, no visible damage to fields, and consistent vegetation patterns."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma expansão agrícola, urbana e viária, além de reflorestamento e crescimento econômico, sem mudanças visíveis correspondentes na minha observação.",
+        "texto": "Significant changes observed in the landscape, with notable expansion of agricultural fields and urban development. Vegetation coverage appears to have increased, indicating potential reforestation efforts. Infrastructure development, including roads and buildings, has expanded, suggesting population growth and economic activity."
+      }
+    }
+  },
+  "riobonito2025-r4c3": {
+    "id": "riobonito2025-r4c3",
+    "mudanca": "Sem mudança aparente relevante",
+    "observacao": "Não identifiquei mudanças visualmente relevantes entre as duas imagens deste recorte. Essa observação não permite confirmar ausência de danos menores que a resolução da imagem.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "Reconhece a estabilidade geral, mas acrescenta contagem de 57 construções, dano zero e integridade de telhados, paredes e fundações que não consigo verificar nesta resolução.",
+        "texto": "The pre-event and post-event images show no noticeable changes , confirming all 57 buildings remain at Disaster Level 0 (No Damage) Structures display no visible cracks , collapses , or water/mud encroachment , with intact roofs and walls intact Surrounding vegetation appears unchanged , with no signs of collapse , or volcanic activity affecting the site All buildings retain original roofing , walls , and foundations , confirming zero impact on the depicted area"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "A descrição de estabilidade da paisagem agrícola e dos padrões dos campos corresponde à ausência de mudanças relevantes que observei.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, indicating stability in the agricultural landscape, no visible structural damage reported, and consistent field patterns maintained."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Descreve um campo verde como novo ou ampliado e afirma expansão agrícola, mudanças que não identifiquei entre as imagens.",
+        "texto": "The satellite image on the left shows a rural landscape with fields and patches of greenery, while the image on the right reveals significant changes, including the presence of a large, dark green area that appears to be a newly developed or expanded agricultural field. The surrounding environment, including the road and buildings, remains largely unchanged, indicating a focus on agricultural expansion rather than urban development."
+      }
+    }
+  },
+  "rs2024-r1c1": {
+    "id": "rs2024-r1c1",
+    "mudanca": "Clara",
+    "observacao": "Água marrom ocupa quase todos os campos antes delimitados; faixas de árvores permanecem parcialmente visíveis. Forte evidência visual de inundação.\n\n",
+    "modelos": {
+      "chg2cap": {
+        "classe": "fiel",
+        "comentario": "Acerta a inundação e ocultação de vias/campos",
+        "texto": "The pre-event image shows a dry , segmented agricultural landscape with distinct rectangular plots , while the post-event image shows widespread flooding , with the road completely submerged under murky floodwaters , obscuring all visible land features , indicating severe environmental disruption despite no structural damage"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Acerta a inundação e ocultação de vias/campos",
+        "texto": "The post-event image reveals significant flooding, with water visibly pooling across previously dry fields, while the pre-event image shows intact agricultural land, free of water intrusion. Vegetation appears disrupted, with darker patches indicating potential soil saturation or damage. No structural changes are observed, as the focus remains on the landscape's transformation due to inundation."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Descreve aumento uniforme de verde, contrário à água marrom dominante; não reconhece a mudança principal.",
+        "texto": "The satellite image on the left shows a landscape with a mix of green fields and patches of brown, indicating agricultural activity. In contrast, the image on the right displays a more uniform green area, suggesting a shift in land use or a change in vegetation."
+      }
+    }
+  },
+  "rs2024-r1c3": {
+    "id": "rs2024-r1c3",
+    "mudanca": "Clara",
+    "observacao": "Água marrom substitui campos e envolve a ocupação na parte inferior; diversas copas e construções continuam visíveis no meio da água",
+    "modelos": {
+      "chg2cap": {
+        "classe": "fiel",
+        "comentario": "Acerta a expansão da água; ",
+        "texto": "The pre-event image shows a dry landscape with intact structures , while the post-event image shows widespread flooding , with expanded water coverage submerging previously dry land , indicating severe ground displacement and infrastructure damage"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Acerta a expansão da água; ",
+        "texto": "The post-event image reveals significant flooding, with widespread inundation of previously dry land, while the pre-event image shows intact agricultural fields and urban structures. Notably, the post-event scene includes waterlogged areas adjacent to the settlement, indicating severe water encroachment, whereas the pre-event image displays clear, dry terrain."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Nota cor avermelhada, mas atribui a horário de captura sem evidência e omite inundação",
+        "texto": "The first image, captured in daylight, showcases a rural landscape with patches of green fields and a small town nestled among them. The second image, taken in a different time of day, reveals a stark contrast with a reddish hue, highlighting the town's buildings and roads more prominently against the surrounding greenery."
+      }
+    }
+  },
+  "rs2024-r2c2": {
+    "id": "rs2024-r2c2",
+    "mudanca": "Clara",
+    "observacao": "Campos e vias ficam encobertos por água marrom, que também envolve a ocupação à direita.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "Reconhece inundação; repete palavras e afirma ausência de dano estrutural sem verificação.",
+        "texto": "The pre-event image shows a dry , vegetated landscape with clear roads and sparse vegetation , while the post-event image shows widespread flooding , with water covering large areas of land areas of land , indicating severe environmental disruption despite no structural damage"
+      },
+      "rsccm": {
+        "classe": "parcial",
+        "comentario": "Reconhece campos e caminhos inundados; conectividade interrompida, estresse vegetal e necessidade de socorro extrapolam a observação direta.",
+        "texto": "The post-event image reveals significant flooding, with water visibly pooling in previously dry fields, submerging portions of the landscape, and altering the terrain's appearance. Roads and pathways appear inundated, disrupting connectivity, while vegetation shows signs of stress or damage due to the floodwaters. The contrast between the pre-event and post-event imagery underscores the rapid onset and impact of the disaster, highlighting the urgent need for relief efforts."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Descreve urbanização onde há avanço de água, mantendo-se a posição da ocupação existente.",
+        "texto": "The image on the left depicts a rural landscape with expansive fields and scattered clusters of buildings, while the image on the right shows a densely populated urban area with numerous buildings closely packed together. The change suggests significant urbanization and development in the area."
+      }
+    }
+  },
+  "rs2024-r2c3": {
+    "id": "rs2024-r2c3",
+    "mudanca": "Clara",
+    "observacao": "Água marrom passa a ocupar ruas, entorno dos edifícios e áreas antes verdes; rodovia diagonal permanece distinguível.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Atribui a terremoto, fissuras, paredes fraturadas e colapsos; omite a inundação e inventa danos não distinguíveis a 10 m.",
+        "texto": "Earthquake-induced ground fissures evident , with dense tree cover reduced to sparse remnants , residential structures show partial collapses and wall fractures , while surrounding vegetation shows widespread soil displacement , and altered terrain contours"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Acerta o avanço de água na área residencial e mudança de cobertura.",
+        "texto": "The post-event image reveals significant flooding, with water visibly encroaching upon residential areas, submerging parts of the landscape, and altering the terrain's appearance, compared to the pre-event image where such inundation was absent."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma expansão urbana e viária e vegetação estável; as posições da ocupação e rodovia persistem e a mudança dominante é água.",
+        "texto": "Significant changes are observed in the satellite images, with the urban area expanding significantly, indicating substantial development and growth. The road network appears to have been expanded, suggesting increased connectivity and infrastructure development. The green spaces, particularly the forested areas, show no noticeable changes, maintaining their natural state. The overall urban sprawl and infrastructure development suggest a thriving, rapidly growing community."
+      }
+    }
+  },
+  "rs2024-r3c3": {
+    "id": "rs2024-r3c3",
+    "mudanca": "Clara",
+    "observacao": "Água do corpo à direita avança sobre margens, campos e entorno de edificações; parte dos campos permanece verde.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "Acerta a submersão de áreas antes secas; ausência de dano estrutural não comprovada.",
+        "texto": "The pre-event image shows a serene shoreline with intact structures , while the post-event image shows widespread flooding , with water submerging previously dry land , indicating severe environmental disruption despite no structural damage"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Reconhece inundação de terra anteriormente seca, coerente com o par.",
+        "texto": "The post-event image reveals significant flooding, submerging previously dry land, while the pre-event image shows intact infrastructure, dry terrain, and clear waterways."
+      },
+      "qwen": {
+        "classe": "parcial",
+        "comentario": "Reconhece água marrom/inundação, mas aumento de vegetação não é claro; hipótese de furacão ou tempestade tropical não pode ser inferida das imagens.",
+        "texto": "Significant changes are observed in the landscape, with the area on the left side of the image showing a noticeable increase in greenery, likely due to vegetation growth. The right side, however, displays a dramatic shift, with the land turning a dark, muddy brown, indicative of extensive flooding. This transformation suggests a severe weather event, possibly a hurricane or tropical storm, that has caused widespread inundation."
+      }
+    }
+  },
+  "rs2024-r4c3": {
+    "id": "rs2024-r4c3",
+    "mudanca": "Clara",
+    "observacao": "Água marrom avança sobre margem, vegetação e setor urbano, mantendo vários edifícios e árvores visíveis.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "Reconhece água sobre terra antes seca, mas atribui a terremoto e inclui destroços sem suporte.",
+        "texto": "Earthquake-induced devastation transformed the landscape , submerging previously dry land under murky waters , obscuring roads and pathways , while adjacent vegetation shows widespread disruption , with scattered debris and altered terrain contours"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Reconhece inundação e alteração da cobertura",
+        "texto": "The post-event image reveals significant flooding, with water visibly encroaching on previously dry land, submerging portions of the landscape, and altering the terrain's appearance. Roads and pathways appear inundated, disrupting connectivity, while vegetation shows signs of damage, with patches of greenery appearing flattened or submerged. The contrast highlights the extent of the disaster's impact, with clear evidence of water displacement and environmental disruption."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma conversão urbana em áreas verdes por planejamento ambiental; não corresponde à inundação visível.",
+        "texto": "The satellite image on the left depicts a densely populated urban area with numerous buildings and roads, while the image on the right shows a significant portion of the area covered in greenery, indicating a shift towards more natural landscapes. This change suggests a potential urban planning initiative aimed at preserving green spaces and enhancing the city's environmental quality."
+      }
+    }
+  },
+  "saosebastiao2023-r3c3": {
+    "id": "saosebastiao2023-r3c3",
+    "mudanca": "Clara",
+    "observacao": "Surgem numerosas faixas e manchas marrons na encosta antes verde; a via e a ocupação à direita persistem.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Reconhece perda de vegetação, mas atribui a incêndio, cinzas e devastação completa sem apoio visual suficiente.",
+        "texto": "Wildfire devastates forested area , transforming lush greenery into scorched earth ; pre-event imagery shows dense vegetation and intact terrain , while post-event scenes display widespread charring , ash-covered terrain , and eradicated foliage , indicating complete ecological disruption"
+      },
+      "rsccm": {
+        "classe": "parcial",
+        "comentario": "Reconhece vegetação perdida e solo exposto; 'deforestation' não distingue deslizamento de remoção humana.",
+        "texto": "The post-event image reveals significant deforestation compared to the pre-event scene, with large patches of cleared land now visible, indicating severe environmental impact. Vegetation density has visibly decreased, exposing bare soil and fragmented greenery, while the road adjacent to the affected area remains intact but surrounded by altered terrain. No structural damage is observed, but the landscape transformation underscores the destructive force of the event."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Atribui as novas manchas a urbanização e construções; omite a principal transformação",
+        "texto": "The satellite image on the left shows a dense forest with minimal human activity, while the image on the right reveals a significant increase in urban development, including roads and buildings, indicating a shift towards more developed areas."
+      }
+    }
+  },
+  "saosebastiao2023-r4c1": {
+    "id": "saosebastiao2023-r4c1",
+    "mudanca": "Sem mudança aparente relevante",
+    "observacao": "Orla, ocupação e vegetação mantêm geometria semelhante; mudam textura da água e ondas.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Incêndio, carbonização e cinzas não estão sustentados; a frase sobre ausência de edifícios contradiz a ocupação visível.",
+        "texto": "The pre-event image shows a serene shoreline with intact structures and clear pathways , while the post-event image shows widespread scorched earth , charred vegetation , and ash-covered terrain , indicating severe wildfire damage Despite the absence of buildings , the environmental changes , with no structural damage observed"
+      },
+      "rsccm": {
+        "classe": "fiel",
+        "comentario": "Estabilidade geral é compatível com o recorte, sem demonstrar ausência de qualquer alteração pequena.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, maintaining consistent coastal features, urban development patterns, and water coverage."
+      },
+      "qwen": {
+        "classe": "parcial",
+        "comentario": "Aumento de embarcações não pode ser confirmado(consigo ver alguns objetos ali, mas não consigo confirmar que são embarcações) ; estabilidade da orla é razoável.",
+        "texto": "Comparing the satellite images, there appears to be a noticeable increase in the number of boats and vessels in the coastal waters, indicating a possible surge in maritime activity. The shoreline, however, remains largely unchanged, with no significant alterations in the urban development or natural features observed."
+      }
+    }
+  },
+  "saosebastiao2023-r4c2": {
+    "id": "saosebastiao2023-r4c2",
+    "mudanca": "Clara",
+    "observacao": "Novas manchas e faixas marrons nas encostas; água próxima à costa torna-se mais clara/amarelada, compatível com turbidez. Edificações e vias mantêm configuração geral.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "fiel",
+        "comentario": "A imagem anterior ao evento mostra uma paisagem costeira nítida com águas claras e uma estrada de terra nítida, enquanto a imagem posterior mostra inundação generalizada, com a mesma construção permanece visualmente inalterada, mantendo sua forma e seu telhado originais, sem apresentar rachaduras visíveis, colapsos, ou avanço de água/lama, confirmando Nível de Desastre 0 (Sem Danos) para todas as estruturas, confirmando Nível de Desastre 0 (Sem Danos) para todas as estruturas apesar das mudanças ambientais",
+        "texto": "The pre-event image shows a clear coastal landscape with clear waters and a clear dirt road , while the post-event image shows widespread flooding , with the same building remains visually unchanged , maintaining its original form and roofing , showing no visible cracks , collapses , or water/mud encroachment , confirming Disaster Level 0 (No Damage) for all structures , confirming Disaster Level 0 (No Damage) for all structures despite the environmental changes"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Acerta a turbidez costeira, mas dizer que a vegetação permanece praticamente inalterada omite mudanças evidentes nas encostas.",
+        "texto": "The post-event image reveals significant sediment displacement along the shoreline, with visible turbidity extending into the water, contrasting sharply with the pre-event clarity, while the surrounding vegetation appears largely unchanged, indicating localized environmental disruption."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma aumento da vegetação e redução urbana; não corresponde às cicatrizes marrons e à permanência da ocupação.",
+        "texto": "The satellite image on the left shows a densely populated urban area adjacent to a coastal region, with a significant portion of the land covered in greenery. In contrast, the image on the right reveals a more extensive area of greenery, with less visible urban development, indicating a shift in land use and possibly a change in the natural landscape."
+      }
+    }
+  },
+  "saosebastiao2023-r4c3": {
+    "id": "saosebastiao2023-r4c3",
+    "mudanca": "Clara",
+    "observacao": "Surgem manchas marrons nas encostas e península e turbidez junto à praia; estrada e ocupação geral persistem.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "parcial",
+        "comentario": "Menciona deslizamentos como possibilidade, mas mistura inundação, prédio destruído, incêndio e terremoto; essas causalidades e danos específicos não são demonstrados.",
+        "texto": "The pre-event image shows a serene coastal landscape with intact structures , while the post-event image shows significant environmental degradation , including a newly visible water body , indicating severe flooding or landslides , and a single building is completely destroyed , reduced to scorched remnants , and altered terrain patterns , indicating the earthquake caused by the wildfire"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Declara ausência de mudanças e omite as alterações evidentes na encosta e na água.",
+        "texto": "No discernible changes observed between the pre-event and post-event satellite imagery, indicating stability in the coastal area, infrastructure layout, and vegetation coverage."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Afirma conversão urbana em ambiente natural/reflorestamento, sem apoio no par.",
+        "texto": "The satellite image on the left shows a densely populated urban area with numerous buildings and roads, while the image on the right displays a more natural landscape with less developed land. The change in the image suggests a shift from urban development to a more natural environment, possibly indicating a reforestation effort or a change in land use policy."
+      }
+    }
+  },
+  "saosebastiao2023-r4c4": {
+    "id": "saosebastiao2023-r4c4",
+    "mudanca": "Clara",
+    "observacao": "onjunto urbano e orla mantêm geometria; surgem cicatrizes marrons na encosta à direita e algumas acima da ocupação.",
+    "modelos": {
+      "chg2cap": {
+        "classe": "nao_fiel",
+        "comentario": "Inundação extensa e submersão de terra seca não estão demonstradas; omite as cicatrizes e afirma ausência de dano estrutural sem base suficiente.",
+        "texto": "The pre-event image shows a serene coastal landscape with intact buildings , clear roads , and lush vegetation Post-event , the scene displays widespread flooding , with water encroaching on the shoreline , submerging previously dry land , indicating severe environmental disruption despite no structural damage"
+      },
+      "rsccm": {
+        "classe": "nao_fiel",
+        "comentario": "Acerta a estabilidade de grande parte da orla, mas a ausência geral de mudança omite as marcas novas na encosta.",
+        "texto": "The post-event image reveals no discernible changes compared to the pre-event scene, maintaining the same coastal layout, building structures, and surrounding greenery. The water's edge, beachfront properties, and vegetation appear unchanged, indicating no visible impact from the disaster."
+      },
+      "qwen": {
+        "classe": "nao_fiel",
+        "comentario": "Maior iluminação de edifícios e atividade urbana são inferências sem suporte; a vegetação não é inteiramente estável.",
+        "texto": "Comparing the satellite images, there appears to be a noticeable increase in the number of illuminated buildings along the coastal area, indicating a heightened level of urban activity. The greenery surrounding the urban area seems to have remained consistent, suggesting no significant changes in the natural landscape. The overall structure of the city appears to be largely unchanged, with no apparent new constructions or significant alterations to the existing infrastructure."
+      }
+    }
+  }
+}

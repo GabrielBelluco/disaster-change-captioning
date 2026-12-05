@@ -1,0 +1,604 @@
+{
+  "status": "completed",
+  "date": "2026-10-16",
+  "analysis": "post-hoc exploratory; no tuning or new inference",
+  "pairs": 988,
+  "scenes": 247,
+  "events": 19,
+  "replicates": 5000,
+  "seed": 17,
+  "method": "Paired percentile cluster bootstrap, stratified by event. Resample 13 scenes with replacement within each of 19 fixed events; retain all 4 crops of each scene. Same draws for all models.",
+  "aggregation": "Corpus BLEU-4 recomputed from n-gram sufficient statistics; ROUGE-L, METEOR, ST5, BERTScore F1 and repetition use pair means.",
+  "confidence": 0.95,
+  "quantile_method": "linear",
+  "numpy_version": "1.26.4",
+  "draw_counts_sha256": "b23505417924cbfe9f3609399edb3ec9ca7519a579ea6427ad6ea6060dc664cf",
+  "scene_order": [
+    "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000000",
+    "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000001",
+    "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000002",
+    "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000003",
+    "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000004",
+    "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000005",
+    "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000006",
+    "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000007",
+    "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000008",
+    "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000009",
+    "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000010",
+    "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000011",
+    "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000012",
+    "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000000",
+    "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000001",
+    "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000002",
+    "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000003",
+    "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000004",
+    "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000005",
+    "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000006",
+    "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000007",
+    "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000008",
+    "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000009",
+    "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000010",
+    "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000011",
+    "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000012",
+    "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000000",
+    "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000001",
+    "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000002",
+    "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000003",
+    "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000004",
+    "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000005",
+    "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000006",
+    "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000007",
+    "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000008",
+    "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000009",
+    "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000010",
+    "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000011",
+    "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000012",
+    "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000000",
+    "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000001",
+    "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000002",
+    "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000003",
+    "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000004",
+    "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000005",
+    "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000006",
+    "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000007",
+    "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000008",
+    "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000009",
+    "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000010",
+    "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000011",
+    "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000012",
+    "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000000",
+    "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000001",
+    "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000002",
+    "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000003",
+    "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000004",
+    "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000005",
+    "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000006",
+    "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000007",
+    "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000008",
+    "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000009",
+    "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000010",
+    "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000011",
+    "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000012",
+    "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000000",
+    "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000001",
+    "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000002",
+    "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000003",
+    "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000004",
+    "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000005",
+    "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000006",
+    "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000007",
+    "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000008",
+    "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000009",
+    "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000010",
+    "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000011",
+    "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000012",
+    "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000000",
+    "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000001",
+    "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000002",
+    "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000003",
+    "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000004",
+    "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000005",
+    "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000006",
+    "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000007",
+    "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000008",
+    "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000009",
+    "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000010",
+    "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000011",
+    "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000012",
+    "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000000",
+    "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000001",
+    "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000002",
+    "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000003",
+    "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000004",
+    "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000005",
+    "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000006",
+    "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000007",
+    "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000008",
+    "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000009",
+    "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000010",
+    "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000011",
+    "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000012",
+    "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000000",
+    "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000001",
+    "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000002",
+    "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000003",
+    "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000004",
+    "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000005",
+    "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000006",
+    "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000007",
+    "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000008",
+    "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000009",
+    "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000010",
+    "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000011",
+    "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000012",
+    "xbd/images-w512-h512/moore-tornado/moore-tornado_00000000",
+    "xbd/images-w512-h512/moore-tornado/moore-tornado_00000001",
+    "xbd/images-w512-h512/moore-tornado/moore-tornado_00000002",
+    "xbd/images-w512-h512/moore-tornado/moore-tornado_00000003",
+    "xbd/images-w512-h512/moore-tornado/moore-tornado_00000004",
+    "xbd/images-w512-h512/moore-tornado/moore-tornado_00000005",
+    "xbd/images-w512-h512/moore-tornado/moore-tornado_00000006",
+    "xbd/images-w512-h512/moore-tornado/moore-tornado_00000007",
+    "xbd/images-w512-h512/moore-tornado/moore-tornado_00000008",
+    "xbd/images-w512-h512/moore-tornado/moore-tornado_00000009",
+    "xbd/images-w512-h512/moore-tornado/moore-tornado_00000010",
+    "xbd/images-w512-h512/moore-tornado/moore-tornado_00000011",
+    "xbd/images-w512-h512/moore-tornado/moore-tornado_00000012",
+    "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000000",
+    "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000001",
+    "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000002",
+    "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000003",
+    "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000004",
+    "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000005",
+    "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000006",
+    "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000007",
+    "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000008",
+    "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000009",
+    "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000010",
+    "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000011",
+    "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000012",
+    "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000000",
+    "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000001",
+    "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000002",
+    "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000003",
+    "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000004",
+    "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000005",
+    "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000006",
+    "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000007",
+    "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000008",
+    "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000009",
+    "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000010",
+    "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000011",
+    "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000012",
+    "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000000",
+    "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000001",
+    "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000002",
+    "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000003",
+    "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000004",
+    "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000005",
+    "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000006",
+    "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000007",
+    "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000008",
+    "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000009",
+    "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000010",
+    "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000011",
+    "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000012",
+    "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000000",
+    "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000001",
+    "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000002",
+    "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000003",
+    "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000004",
+    "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000005",
+    "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000006",
+    "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000007",
+    "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000008",
+    "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000009",
+    "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000010",
+    "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000011",
+    "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000012",
+    "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000000",
+    "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000001",
+    "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000002",
+    "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000003",
+    "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000004",
+    "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000005",
+    "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000006",
+    "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000007",
+    "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000008",
+    "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000009",
+    "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000010",
+    "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000011",
+    "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000012",
+    "xbd/images-w512-h512/socal-fire/socal-fire_00000000",
+    "xbd/images-w512-h512/socal-fire/socal-fire_00000001",
+    "xbd/images-w512-h512/socal-fire/socal-fire_00000002",
+    "xbd/images-w512-h512/socal-fire/socal-fire_00000003",
+    "xbd/images-w512-h512/socal-fire/socal-fire_00000004",
+    "xbd/images-w512-h512/socal-fire/socal-fire_00000005",
+    "xbd/images-w512-h512/socal-fire/socal-fire_00000006",
+    "xbd/images-w512-h512/socal-fire/socal-fire_00000007",
+    "xbd/images-w512-h512/socal-fire/socal-fire_00000008",
+    "xbd/images-w512-h512/socal-fire/socal-fire_00000009",
+    "xbd/images-w512-h512/socal-fire/socal-fire_00000010",
+    "xbd/images-w512-h512/socal-fire/socal-fire_00000011",
+    "xbd/images-w512-h512/socal-fire/socal-fire_00000012",
+    "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000000",
+    "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000001",
+    "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000002",
+    "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000003",
+    "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000004",
+    "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000005",
+    "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000006",
+    "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000007",
+    "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000008",
+    "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000009",
+    "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000010",
+    "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000011",
+    "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000012",
+    "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000000",
+    "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000001",
+    "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000002",
+    "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000003",
+    "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000004",
+    "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000005",
+    "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000006",
+    "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000007",
+    "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000008",
+    "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000009",
+    "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000010",
+    "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000011",
+    "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000012",
+    "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000000",
+    "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000001",
+    "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000002",
+    "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000003",
+    "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000004",
+    "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000005",
+    "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000006",
+    "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000007",
+    "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000008",
+    "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000009",
+    "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000010",
+    "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000011",
+    "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000012"
+  ],
+  "event_scene_counts": {
+    "guatemala-volcano": 13,
+    "hurricane-florence": 13,
+    "hurricane-harvey": 13,
+    "hurricane-matthew": 13,
+    "hurricane-michael": 13,
+    "joplin-tornado": 13,
+    "lower-puna-volcano": 13,
+    "mexico-earthquake": 13,
+    "midwest-flooding": 13,
+    "moore-tornado": 13,
+    "nepal-flooding": 13,
+    "palu-tsunami": 13,
+    "pinery-bushfire": 13,
+    "portugal-wildfire": 13,
+    "santa-rosa-wildfire": 13,
+    "socal-fire": 13,
+    "sunda-tsunami": 13,
+    "tuscaloosa-tornado": 13,
+    "woolsey-fire": 13
+  },
+  "models": {
+    "Chg2Cap época 19": {
+      "BLEU_4": {
+        "estimate": 0.06507223349143335,
+        "ci95": [
+          0.061033831518514776,
+          0.06911008904470219
+        ]
+      },
+      "ROUGE_L": {
+        "estimate": 0.21921084543724575,
+        "ci95": [
+          0.2143776921393217,
+          0.22381491443747814
+        ]
+      },
+      "METEOR_NLTK": {
+        "estimate": 0.253726372442677,
+        "ci95": [
+          0.24777248194275808,
+          0.25951813210282243
+        ]
+      },
+      "ST5_SCS": {
+        "estimate": 0.6785582739106715,
+        "ci95": [
+          0.6715663168283929,
+          0.6857153388605122
+        ]
+      },
+      "BERTScore_F1": {
+        "estimate": 0.8694444437499954,
+        "ci95": [
+          0.868306252444804,
+          0.8705616992464673
+        ]
+      },
+      "repeated_trigrams": {
+        "estimate": 0.0110980731375072,
+        "ci95": [
+          0.009444747941702743,
+          0.01290402100694761
+        ]
+      },
+      "empty_captions": 0
+    },
+    "RSCCM": {
+      "BLEU_4": {
+        "estimate": 0.016545941601609212,
+        "ci95": [
+          0.014814062021399588,
+          0.018308323063179113
+        ]
+      },
+      "ROUGE_L": {
+        "estimate": 0.15125513526079432,
+        "ci95": [
+          0.14818349160497765,
+          0.15438611925804924
+        ]
+      },
+      "METEOR_NLTK": {
+        "estimate": 0.14304416307048237,
+        "ci95": [
+          0.13913952321718306,
+          0.14690385267669173
+        ]
+      },
+      "ST5_SCS": {
+        "estimate": 0.5570643743395769,
+        "ci95": [
+          0.5480545291997595,
+          0.5660702368761661
+        ]
+      },
+      "BERTScore_F1": {
+        "estimate": 0.8563365045226055,
+        "ci95": [
+          0.8535630710422992,
+          0.858435713665688
+        ]
+      },
+      "repeated_trigrams": {
+        "estimate": 0.0006530157246528733,
+        "ci95": [
+          0.00042477050055869957,
+          0.0009099393928041434
+        ]
+      },
+      "empty_captions": 2
+    },
+    "Qwen 3B": {
+      "BLEU_4": {
+        "estimate": 0.005473050810315912,
+        "ci95": [
+          0.0038968366593809117,
+          0.006649488304298274
+        ]
+      },
+      "ROUGE_L": {
+        "estimate": 0.13882753588856667,
+        "ci95": [
+          0.13659108993736643,
+          0.14113606804687748
+        ]
+      },
+      "METEOR_NLTK": {
+        "estimate": 0.13429826639542392,
+        "ci95": [
+          0.13177779225892564,
+          0.1369136989045148
+        ]
+      },
+      "ST5_SCS": {
+        "estimate": 0.4620693589977948,
+        "ci95": [
+          0.45657334920758236,
+          0.46767156343846145
+        ]
+      },
+      "BERTScore_F1": {
+        "estimate": 0.8436759540788558,
+        "ci95": [
+          0.842947995056387,
+          0.8444063050498968
+        ]
+      },
+      "repeated_trigrams": {
+        "estimate": 0.007643124990330957,
+        "ci95": [
+          0.00683283171453063,
+          0.008500423730919355
+        ]
+      },
+      "empty_captions": 0
+    }
+  },
+  "differences": [
+    {
+      "a": "Chg2Cap época 19",
+      "b": "RSCCM",
+      "direction": "A minus B; positive favors A except repetition",
+      "metrics": {
+        "BLEU_4": {
+          "estimate": 0.04852629188982413,
+          "ci95": [
+            0.044472527161466796,
+            0.05253469025815148
+          ]
+        },
+        "ROUGE_L": {
+          "estimate": 0.06795571017645144,
+          "ci95": [
+            0.06323024589683529,
+            0.07267542601866096
+          ]
+        },
+        "METEOR_NLTK": {
+          "estimate": 0.11068220937219461,
+          "ci95": [
+            0.10421136853634105,
+            0.11701900832748557
+          ]
+        },
+        "ST5_SCS": {
+          "estimate": 0.12149389957109458,
+          "ci95": [
+            0.11173348980935252,
+            0.13087539648496824
+          ]
+        },
+        "BERTScore_F1": {
+          "estimate": 0.013107939227389953,
+          "ci95": [
+            0.011002218883167875,
+            0.015738169854951804
+          ]
+        },
+        "repeated_trigrams": {
+          "estimate": 0.010445057412854326,
+          "ci95": [
+            0.008748563169665014,
+            0.012266942231580771
+          ]
+        }
+      }
+    },
+    {
+      "a": "Chg2Cap época 19",
+      "b": "Qwen 3B",
+      "direction": "A minus B; positive favors A except repetition",
+      "metrics": {
+        "BLEU_4": {
+          "estimate": 0.059599182681117434,
+          "ci95": [
+            0.055493332829745244,
+            0.0637961553371331
+          ]
+        },
+        "ROUGE_L": {
+          "estimate": 0.08038330954867909,
+          "ci95": [
+            0.07576857571311818,
+            0.08491329301395677
+          ]
+        },
+        "METEOR_NLTK": {
+          "estimate": 0.11942810604725307,
+          "ci95": [
+            0.1135559146560312,
+            0.12487157240885113
+          ]
+        },
+        "ST5_SCS": {
+          "estimate": 0.2164889149128767,
+          "ci95": [
+            0.2088211600818651,
+            0.22382757482384893
+          ]
+        },
+        "BERTScore_F1": {
+          "estimate": 0.02576848967113965,
+          "ci95": [
+            0.02475879469712978,
+            0.026740366727234302
+          ]
+        },
+        "repeated_trigrams": {
+          "estimate": 0.0034549481471762428,
+          "ci95": [
+            0.0015607244961071437,
+            0.005525498191839308
+          ]
+        }
+      }
+    },
+    {
+      "a": "RSCCM",
+      "b": "Qwen 3B",
+      "direction": "A minus B; positive favors A except repetition",
+      "metrics": {
+        "BLEU_4": {
+          "estimate": 0.0110728907912933,
+          "ci95": [
+            0.009212244836651357,
+            0.013234240126337197
+          ]
+        },
+        "ROUGE_L": {
+          "estimate": 0.012427599372227649,
+          "ci95": [
+            0.00948784977595717,
+            0.015385000224069537
+          ]
+        },
+        "METEOR_NLTK": {
+          "estimate": 0.008745896675058457,
+          "ci95": [
+            0.004777750350940051,
+            0.01264130917535899
+          ]
+        },
+        "ST5_SCS": {
+          "estimate": 0.09499501534178212,
+          "ci95": [
+            0.08742884738108554,
+            0.10234081586661084
+          ]
+        },
+        "BERTScore_F1": {
+          "estimate": 0.012660550443749696,
+          "ci95": [
+            0.00997291411073343,
+            0.014714842238406961
+          ]
+        },
+        "repeated_trigrams": {
+          "estimate": -0.006990109265678084,
+          "ci95": [
+            -0.007902326379838497,
+            -0.006104667515735989
+          ]
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Conditional on these 19 observed events, checkpoints, references, and generation settings; not an estimate for unseen disasters.",
+    "Scenes are the resampling unit; unknown spatial dependence between scenes can still make intervals overconfident.",
+    "Does not include training-seed uncertainty, annotation errors, model pretraining exposure or geographic shift.",
+    "18 pointwise intervals, without simultaneous multiple-comparison control; no formal p-values or visual-accuracy claims.",
+    "RSCCM empty captions remain in all denominators; zero semantic-credit failure policy retained, not new scoring.",
+    "This analysis was chosen after examining test results; report transparently as supplementary, not preregistered."
+  ],
+  "validation": {
+    "original_overall_metrics_match": true,
+    "bleu_resample_fixture_match": true,
+    "all_ids_and_references_match_manifest": true,
+    "inputs_unchanged": true
+  },
+  "sources_sha256": {
+    "data/RSCC/prepared/rscc-full-v1/manifest.jsonl": "cdd3753cf7bce054cba0567786916774ad268175cfbf178dd573e17e32a25024",
+    "output/tcc/revisao-tres-modelos-2026-10-15/dados.json": "37db7e6c337fbc421f47f63b497e2233051ad34a577c7816617d67ad37f6bba8",
+    "output/rscc/rscc-full-test-v1/best-predictions.json": "bda6bf7674f21efe495b7e8eab9f5bcf37f15cf303083c6b4e63d261399ee553",
+    "output/rscc/rscc-full-test-v1/scores/best-meteor.json": "cc901981bd1ee6cadc10bb5e64e701aa7f7f59a7900a648b98bfdde5787dfd43",
+    "output/rscc/rscc-full-test-v1/scores/best-st5-scs.json": "77481363e97eba704d2a4c79ed619490a3d365760202fb324ab0e98a88d1cdc4",
+    "output/rscc/rscc-full-test-v1/scores/best-bertscore.json": "7fc5912f3647098948a9e411a64532db433f3862ce49551cef1f34b6f1cade09",
+    "output/rsccm/official-test-v1/generation-resume-v1/qwen-predictions.json": "59eb66bee6db4be3c38b6d8f87ece9fb63c7dde58f2cda63243656ec76a5b3b7",
+    "output/rsccm/official-test-v1/scores-resume-v1/qwen-meteor.json": "7240823e10781edcef31cd3ab618a33408fc7c7df5ab81e19f62c0d011640a1d",
+    "output/rsccm/official-test-v1/scores-resume-v1/qwen-st5-scs.json": "9ac4731b5bbcb1f344688c3e7202cc0df972d7176a41e434d5010d62a92d576e",
+    "output/rsccm/official-test-v1/scores-resume-v1/qwen-bertscore.json": "764a2d0e73bb5fac82773ccc6ec7ca7312cce7478519d64ff11792fbb6f28575",
+    "output/qwen/official-test-v1/generation-resume-v1/qwen-predictions.json": "b936e91e1ce7490fdaecb5d4b8a4efa2177d15abf1d300f989f62b0e0e7d57b8",
+    "output/qwen/official-test-v1/scores-resume-v1/qwen-meteor.json": "18965bf848080d61ae702b721b9541189aa490c3cf5885be20f11185e9e2de1f",
+    "output/qwen/official-test-v1/scores-resume-v1/qwen-st5-scs.json": "15a5b5f457030dcb5ab166053ddca97a992633f6b436b709cb4d1559a2d2b779",
+    "output/qwen/official-test-v1/scores-resume-v1/qwen-bertscore.json": "e8b05ff7cef8fe90f46541f602dc4ac894d3835e6b971188f81c03a6bfb97af1"
+  },
+  "script_sha256": "9b4f82386746d31a087d48c4f4cc8cdef582c316182903e6048cc4c35a2b7d3f",
+  "method_reference": "https://aclanthology.org/W04-3250/ (paired bootstrap for text evaluation; scene clustering/event stratification are local adaptations)"
+}

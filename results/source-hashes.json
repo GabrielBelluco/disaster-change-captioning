@@ -1,0 +1,12 @@
+{
+ "output/rscc/rscc-full-test-v1/best-predictions.jsonl": "317a15ae39c9c54b77850125febcf32d10d055f4d7d15a001bff0608088cd270",
+ "output/rsccm/official-test-v1/generation-resume-v1/qwen-predictions.jsonl": "165e7ec5dcd76aeca68f474cc894620c7f11fee3711c7989e0dd2a0acad26af1",
+ "output/qwen/official-test-v1/generation-resume-v1/qwen-predictions.jsonl": "16cc68c06b5e63de392ea97fb2df7605162c0430227cc766902e7b760263b1cd",
+ "output/brasil/comparacao-ep19-rsccm-v1/chg2cap/predictions.jsonl": "c3d95fd7df20b4416bd21129b88fba1715c0a7560a39c50ebe5197f1313d3007",
+ "output/brasil/cinco-casos-v1/chg2cap/predictions.jsonl": "fbfd3d2ba6238cc0dd50914ed20a0ab47f485d41bb8812e213cd452cee813a72",
+ "output/brasil/comparacao-ep19-rsccm-v1/rsccm/predictions.jsonl": "3eb23ca341cbfbf3e33e64635b941e1c7b3f901b51bba21a3ebdad02501a351c",
+ "output/brasil/cinco-casos-v1/rsccm/predictions.jsonl": "ad30d248104a2337149aed236c5448086bd4bef43cbfad423852bcff0e12f167",
+ "output/brasil/comparacao-ep19-rsccm-v1/qwen/predictions.jsonl": "a60ebf6ad2bd97cc5dcf0602ca3bc8447049cb0bedbea2e13bf0d23e930f402c",
+ "output/brasil/cinco-casos-v1/qwen/predictions.jsonl": "2b0cf0ef7299b3290cc6f49bfa094386e139d3149f561f6b6e3465e53eae8b5e",
+ "output/rscc/rscc-full-session-04/manifest.jsonl": "cdd3753cf7bce054cba0567786916774ad268175cfbf178dd573e17e32a25024"
+}

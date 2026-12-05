@@ -1,0 +1,4980 @@
+{
+  "metric": "st5-scs",
+  "parameters": {
+    "predictions": "output/qwen/official-test-v1/generation-resume-v1/qwen-predictions.json",
+    "model_path": ".venv/rscc-semantic/models/sentence-t5-xxl",
+    "metric": "st5-scs",
+    "output": "output/qwen/official-test-v1/scores-resume-v1/qwen-st5-scs.json",
+    "batch_size": 1,
+    "threads": 4,
+    "device": "cuda",
+    "dtype": "float16",
+    "max_seconds": 7200,
+    "bert_layers": 17,
+    "check_only": false,
+    "split": "test",
+    "allow_test": true
+  },
+  "source_sha256": "b936e91e1ce7490fdaecb5d4b8a4efa2177d15abf1d300f989f62b0e0e7d57b8",
+  "test_evaluated": true,
+  "versions": {
+    "torch": "2.4.0+rocm6.1",
+    "transformers": "4.46.3",
+    "sentence-transformers": "3.3.1",
+    "bert-score": "0.3.13"
+  },
+  "max_token_length": 256,
+  "truncated_texts": 0,
+  "per_pair": [
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.40963519422392275
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4689016477246461
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.41287028328623443
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.40067763275711776
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.35969518267792105
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5696129260870054
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.35735644187081433
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.41348668574424197
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.45861164256586284
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.6295313942110389
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.48169311624420524
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.44462378842840666
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5181980382365869
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.330315164853326
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.6338633253837919
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3293502348539688
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4756539760676653
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5068207094021473
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.47713790035561293
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5508201383284392
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4345689622136638
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4798116943910021
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4341491945115176
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4979364538100192
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.37739164427570304
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.37348298835357563
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.530754510256693
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3514467613385146
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.33771980086423237
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4738530952839867
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4134066001247462
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.43137629690000023
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.42985250030954725
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.41251504439103004
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4881367063883687
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.465581643322368
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.42893998779329673
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.38110617202780134
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.45572441459496815
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4773022430201673
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.37414272972889984
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5464744425534566
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5145977496145566
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.40115597191888525
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.42722807168589644
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.529627312957202
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.44895728103588034
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.47145123703460223
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.36314183639393616
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.44679429521116154
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3428437818285775
+    },
+    {
+      "id": "xbd/images-w512-h512/guatemala-volcano/guatemala-volcano_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.2721389428851103
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4250145030427565
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3782732951433772
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.43780858012180257
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5184939997458041
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3859226308570641
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.35541244178826537
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.38312495079444575
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4676948944371605
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.39555832405702485
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.44391312400118094
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5035215241372814
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5049341230214908
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.507238439747613
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3953537972815298
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.42546730550581296
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5586207192614535
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.374541177097511
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5223398142891045
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4932143810730269
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.6102675706067784
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4016248604284562
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.42039575059963713
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.6401821534326168
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4934553053998942
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.47907911108908746
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3624311905913941
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.48645483778407617
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5569195855157897
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.46206816332393436
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5228867184173142
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4139863874626725
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.44843505266923267
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5458102888767129
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5248225037419191
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.36844005818651226
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4931816758937857
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5825560577478713
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5070985643552455
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5014874765163003
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4862694923498228
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3795435058470852
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.42508870098420054
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3671478124323144
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4907849724213641
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.43315741169486327
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.6031545840961439
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4176490196779289
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.6333929199646459
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.47028260797841576
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4518164123536637
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.42867703842147853
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-florence/hurricane-florence_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.48177926657261766
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5958330529996638
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5841280296546139
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.606535946384543
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3907747214287474
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4569690540618148
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.46405608499984186
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.31661974504293244
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5522142678013005
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5737635232945034
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4637040867206522
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4331659083134671
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4633309595025659
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5884353921530905
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3919857810643326
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5134272809329821
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3822790985636985
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4007375015405494
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5457017386017604
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5997189212225282
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4481091143670785
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5406810077694626
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.29552094760848563
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4154782501304346
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5252054840845167
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4368143182111889
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3655111172976598
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.49240588238788363
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.47898737170694056
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4912040869946313
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5460679294779218
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4195341534744247
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.36907857599151117
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4035392200493038
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4891275489867598
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4906205523651036
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4902113304507312
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.38400813632368946
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.48410325673488236
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4103693248686113
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4254373649164972
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3605400953683563
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4115987489070742
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.45822541655526905
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5241741546018626
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.362060364610826
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5611387638906363
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3855069629421146
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.36715239667007277
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.344017452878469
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5906292151427424
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3178897007826753
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-harvey/hurricane-harvey_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5563714532682859
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5470329200552749
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5097626510291278
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5034962867538539
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.34816559470791425
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.47823430387325633
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5717800671807585
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5601651481414877
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.6512055732984631
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5851542285768967
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.44830872235348446
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5952900406163435
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5361576551551772
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3840344941211083
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.38119190069662845
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4877239920365525
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4363711930807481
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5187552086547951
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.513853795352361
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5739664061710749
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5134510145733227
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.47923689080399356
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5416135042548492
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4099458517992022
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.37150777167352755
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.6203568403940439
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.523358053296846
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5912421938572178
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5853941981717035
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4692699846312268
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4345411607800496
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4488523417087208
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.49607053646897076
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.6190228045932156
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5001281833360982
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5326735798757523
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4609584183444538
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5444388856967686
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.38834771694433406
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3900422968520681
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3769122377888904
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4949248752434627
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5234882426852643
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4176536155552528
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5541244934283841
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.49070487145954866
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5341273321404159
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.32842361527927694
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4052152030646801
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.37571382229893796
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.40418520584116224
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5686263388247931
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-matthew/hurricane-matthew_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5332879944866828
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.44186699904178606
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5503766457765416
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5006065986075183
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.47186956871619923
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.6195896398438557
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.6039731899560523
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4962947918301817
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3575797147921608
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4537161354387147
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.45960025391682596
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3864902857458861
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5599248357007705
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.36485371328173377
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.49422169344626543
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5162074720889
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.40962286586726837
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4443207315729371
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4588433972108022
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.41006743474471846
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.44772179688485636
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.541773916550565
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5221746811145829
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5996027002071251
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.31436165145677897
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.550179360948252
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5208331065303642
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.350784723649735
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4116070601555314
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5032768815510004
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5992628971259423
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4990670673177659
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.37558665527667534
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5334843963821767
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.39273137606069713
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.48215508559230985
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.46629588887574774
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3422973217711423
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.394874211661145
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5441804467296271
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4496012177560507
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4786202030596422
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5336948468742282
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.6037612520139964
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.32253651128078126
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4291654003983896
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4147125797057765
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3884007349622285
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.46865713192217645
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3947569017874902
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5370238642822966
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.41195633263048115
+    },
+    {
+      "id": "xbd/images-w512-h512/hurricane-michael/hurricane-michael_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3669077434020394
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.45662436035738146
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5383885909462527
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5484429387078152
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.6349234476244557
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5628738293378865
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4446424345676828
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.6114554079316461
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.543860968119492
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5669198849371015
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.7468786975701418
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3770745147066409
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5333420884013962
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.40263227227694
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4804636280565175
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4690852523090704
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4568309436418643
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.43801285245308214
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4950495224433144
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4269908663936324
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4853028329459593
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4118827799598972
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.2804269404193226
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.34217588735342774
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3736087525458255
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.40193642207958713
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.38385332042518605
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.40720538607048073
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5428041609934253
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4657185035429307
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4043086780458745
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.46122383916154236
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.36159966110815506
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4430348477829198
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4908560693256776
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5222746381900013
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4746435551826996
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.37582006506844157
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.29554617658800675
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3582439581497125
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.46325462376312876
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5295814296056954
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4153946223891986
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.39657458396808676
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5444622541374848
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.6090219146207494
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.6513694849010313
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5991834630015807
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5265320499043772
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4690353796571462
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5375308444729244
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.35878721243880607
+    },
+    {
+      "id": "xbd/images-w512-h512/joplin-tornado/joplin-tornado_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.41403356864722324
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3060657498952184
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3726313921656602
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.47497124058083523
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3773687661634118
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.44720282774472536
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.49858997086458995
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.2828103094614841
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.35510927407269627
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.38449656541167726
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5153936858347248
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5401504633000204
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.44267237468875426
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.38832639687560777
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.27779427172505794
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.42763666812342666
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3927399108258942
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.351583918429241
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.399921525639469
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.457970071633348
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4639570574387527
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4303458314357002
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3783064047799033
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4621604017211851
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.44376475682974126
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.35602064210321394
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4633557998682549
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4620440102212162
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3699463152353533
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3634665880747517
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4948867244038788
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3908280556906763
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.2893933421563868
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.39220150397559644
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4575500163825898
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.38350275351772195
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.43754335808519146
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.464584255458616
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3689794949067507
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4961952638701528
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.43802151558133706
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.47455423238246014
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3125143555909101
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3181019674137498
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3856680971155939
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.42239069703060644
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.49272618618947667
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3510244704524517
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4840663255032591
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.43468274501135407
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.512185782964423
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.458004282135005
+    },
+    {
+      "id": "xbd/images-w512-h512/lower-puna-volcano/lower-puna-volcano_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.593462177408086
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5073585484083963
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.278491815899881
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.44847025340175173
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.45312935136633214
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.42881785447249676
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4114519352984546
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.46550967892660505
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4756539760676653
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3470976528197101
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3709571950727976
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.39321719127597404
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3297493291914865
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.44403019717156433
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3450252341714225
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.45361647310913034
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4589729755816945
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3166813014183054
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4293142607449292
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4490632853087677
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3454275590448705
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.47802601770601366
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.49804239376812837
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4768682635982645
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.42740996488418187
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3860788559015081
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.47147961639155317
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3155943992933885
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5047038719085831
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.40681806047921
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4434546035835113
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4429731230017538
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3533215908516399
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3580298755056849
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3919631788031021
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3778235136036627
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.30227260241586446
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4682087862369373
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.42681547819003757
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4658601187133455
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.44591650070253086
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4777328795438596
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4553929422515221
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3920825208970425
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.44193961814817007
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4055958280027382
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3326806110312833
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.44332422014240563
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.306262564653961
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4461369637772727
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4154319548154945
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.34525231746831114
+    },
+    {
+      "id": "xbd/images-w512-h512/mexico-earthquake/mexico-earthquake_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.40244831675535514
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5016345592261865
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.686084106381068
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5247283872891323
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.44218263877055053
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4210687392268032
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4211114338940841
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5836500971831403
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.37569576022658274
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5118647656313597
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.6666723775222417
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3030184326125544
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.34466479784265786
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.33240441410959864
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4531320941425764
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.25041949431758714
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.41230253379398035
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.388384648195553
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.521988252351412
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3565995018329158
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.35465224765153364
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5524508040260452
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5128448322309109
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4692717123394181
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3634621256388504
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.49929357525950363
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5428659172028966
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4609242742881179
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.46931296263172045
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5733633310571559
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.489410115595482
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3249319867747071
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.43127452375107506
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4715258706848269
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3591638416084931
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3982709253866417
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3620397453562307
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.44273926512780953
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.6770043851151718
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3282786796940737
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3954823046943819
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5067200063695317
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3293432420590907
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4816455401721725
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4645554026802434
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.47351267125737007
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3291815825989758
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.42022347734185217
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.46901227967002745
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.6551307263117101
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5171663433687219
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4660118657526895
+    },
+    {
+      "id": "xbd/images-w512-h512/midwest-flooding/midwest-flooding_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.47636528619138996
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.48212364077191816
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5069655360185868
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5156118842408611
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5501015646815393
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.622523388934898
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.529639603590643
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.47467619724789323
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5000336633801072
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5358468690901803
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.38603562436522604
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.6223041352982264
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3779630563545602
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4597862159717292
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5509607314392575
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.47817995776546784
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4291813735102669
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.40535817883341896
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5524015652211077
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.44410690426451943
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5162096583654537
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4464976693375761
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5556875794771978
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5303048688765519
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4592969217878443
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.648826985664868
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4075784092365818
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4245103072041436
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4157986282720874
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4166135101299175
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5001801236859371
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5847004925651693
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.42854062368682716
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3900381922024152
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4367566723421547
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4855985069384938
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5285780435048223
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.368672060904078
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4808753100440084
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5663884666853832
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3275367133520274
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5838158325115326
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.39140050953823424
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.6319384598472997
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5411366133328174
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4959959117403047
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3847958002164513
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.44226203927193614
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3805744152775186
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.26538030549132985
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.36348862757954575
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4223800266528034
+    },
+    {
+      "id": "xbd/images-w512-h512/moore-tornado/moore-tornado_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4473916019674657
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5243629638473668
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.484834219838256
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5348782335875164
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.421668939323359
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4829456130163871
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4354695074551476
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4863402630918911
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.46427884131591385
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.44567065317593924
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.46996583797027486
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4103165969525353
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4658253032185384
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.361422438966046
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3721105102602836
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5576497769038724
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5052178668840914
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5117357098555132
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.45043266755142947
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.48927109477226693
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.38864647030699884
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.6204192739706892
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5252238755505682
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5006056967135866
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4430560475152971
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.43872722191100083
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5100381556298674
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4431456342429312
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5712912895288318
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.6115383707302643
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4438454911055723
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.44117865416220753
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.40617839232974534
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.45275907273388594
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4663873985587355
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4283399169373485
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5730585593675771
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4079364149286557
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5655561308946344
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3745076371809899
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.6106753580367053
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5566831064149028
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.47947378963624304
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3146350417582473
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4474510166987219
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4304905808415151
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5308441876648201
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4957836195589373
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.43612074294674263
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5064754649377718
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5771301621031714
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.525477791493375
+    },
+    {
+      "id": "xbd/images-w512-h512/nepal-flooding/nepal-flooding_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.49294720090316924
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3187185588664456
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.42049450034943814
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.39190859217935253
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3458967164326701
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.385802552033926
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3964026099431732
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3757708985280174
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5070234061705823
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.359047482945683
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.35334429078039015
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4804320374469861
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.46774305581184455
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3048163278208265
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4834385616207705
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.48255255158299176
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3524075212098931
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4740345112860833
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4728928732976662
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4923649622067645
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3167048959900118
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5173260401348392
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.41989140478822456
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3348330086764189
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.36327828682206587
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3282257543705303
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4141207887788105
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4126232596485837
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4072700297261299
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4455842732169904
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.37139846279468275
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4080234652746868
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4638524721986975
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4954500120056993
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3433063014106951
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5047910439316088
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.41089240515225506
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3816078483113137
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.47068455921183483
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.41368907950358436
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4623058918535647
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5047758532861372
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.48351203162270023
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.42070780840730115
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3633867251023002
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3236220062950085
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5300052490838741
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.34453094025805914
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.6104895213630059
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.417646422023051
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4634222950435145
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.45446903608445943
+    },
+    {
+      "id": "xbd/images-w512-h512/palu-tsunami/palu-tsunami_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4121543644845806
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4784369625787214
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.33349541472942734
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4575145544563423
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3919609760868201
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.41619173204694365
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.597124569530387
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.6033150542377933
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4716596676942794
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4361248563429597
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.46436633392967125
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.46582637774490415
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4599618928545228
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5524646492047939
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.41250949540072074
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.49572806390525753
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.47457849313063555
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.46499175417457916
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.546209624542051
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.43875416912133963
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5669017573678855
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4967810785218225
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5584013405782106
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.38823198880796866
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.41191188319994165
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4010889620802861
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.35434512495264764
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.40742007259384305
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5876562312735936
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5561642731710031
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5278501027871381
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.46724220989662996
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.47005328686852055
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.407738655034884
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.44172717780203047
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.42076433458051027
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4993218232302917
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.48565219839625057
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4336273493447044
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.42153130123815036
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5073389839628439
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4949910005505225
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5113899519239579
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4438179196656341
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4783044022169305
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5310861912205583
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5025412817515067
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5471268141264399
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5651227293670855
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4140131064722616
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5167367310451402
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5576849099790878
+    },
+    {
+      "id": "xbd/images-w512-h512/pinery-bushfire/pinery-bushfire_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5236761901470377
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.6185029144639101
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5466823177010985
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.6231509316624626
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5847977734128441
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3772654059749067
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5548388380716788
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3834678312671414
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3837043057576406
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5483090032894061
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5370806916418044
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.38652226013757135
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.519456855086953
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4312639084168874
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4006700523949492
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.504888770146008
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4165672302570908
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.48659011658770707
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.38717161711794934
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5564424602676691
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3635064784099746
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3325945942263177
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4039946211676773
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4332754529844815
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3754234096889317
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.40138020276901937
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4504087115079235
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5393393026476081
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3195970834942557
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5846264763206992
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5093742144321347
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4809350190560849
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5544164811273916
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.46125073911365105
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5692712860777092
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5022869007205985
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.44407796893678403
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3911162210696802
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.36745238041643125
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.37188474216110956
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.39303410014436685
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4903142817050655
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.44334251803078883
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.43898290346712704
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4730472292497717
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4885980159173199
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4501467214740075
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4854202266635598
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.46418535645485076
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.48204360558016685
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.501916726944285
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.44295109467017363
+    },
+    {
+      "id": "xbd/images-w512-h512/portugal-wildfire/portugal-wildfire_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5373075684426039
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4296595293847314
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.43743474384693926
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5906377747857663
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3924140473177515
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3514645719318537
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3287986200659733
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.48717554434253313
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.37648097006066583
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4482866222247603
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.35094439444032854
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.42648409526942915
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4488816937191741
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.48987856076621794
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4190875739470377
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4326773797658386
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5459048790683911
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3891855274468784
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.7144996766180656
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4115275142239633
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4954364648122351
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4390600611436595
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3115092365724791
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3339505226482802
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.291184272177025
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.2966731838291399
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.43113837488827855
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5477813806594969
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.2808100077178137
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.483513133178612
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.6977071674144504
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4334456421684928
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4304955762946351
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4838123777040142
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4531266086011558
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.6902931534539172
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5099660172465456
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.40404602425967023
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.311785903948681
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.330339859095274
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.46336211717181874
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5047156605159626
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4657092640968889
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.42387088644727683
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.44831940608845927
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.49232415578262906
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.43693745030132897
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.38449788911767296
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.34434958910453245
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5472605569679071
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4297483193847745
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.39629474141115617
+    },
+    {
+      "id": "xbd/images-w512-h512/santa-rosa-wildfire/santa-rosa-wildfire_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.48308398354260146
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5969250122110845
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.6382927610937917
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.48551676211333133
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5780893311303146
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.6302372422324162
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.611915018258415
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5223806390913711
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.6478618852746015
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.45719802648614116
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4217365125883483
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5461568145790316
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5612685752741335
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.28525750793961485
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4032223411433953
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4237667663533481
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5261570488437285
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5681412002726486
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5021404812865251
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5773381771097796
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5940534842173961
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5908711828019421
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3084935075363911
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5727018546514242
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3043216709409389
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.36002665448519305
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4397068055175624
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4172221498086886
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4872915789232901
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5111530553224108
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3247840248802055
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5550485873448667
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4213704765734493
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4982113895447908
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.7535771362785957
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.6161354185274629
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.42668108021254186
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.35032741724994637
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4859234780823839
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3800163218458054
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.46554533796889735
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.43913857086890334
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.6199066622664146
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3377565703304919
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5153162160724514
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.464633383011987
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.42451798334723273
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.46228237190902144
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4775725895855367
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3780004480570198
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5018423075003486
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.38174032286357573
+    },
+    {
+      "id": "xbd/images-w512-h512/socal-fire/socal-fire_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.37231277094723336
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.563801642686599
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5661764819166595
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.42035089682664756
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.37979308728955574
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.41024116636472974
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4373577767090743
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5296287175914003
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4676408111075519
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5449496861748645
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5835961494212016
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5128185968872336
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.6418199165600671
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.49651989962284276
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5230444563779792
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5731848969504505
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.585690309430561
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4554221553254358
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.43845275362909364
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5249395542372681
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4744932033943323
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5309900375931942
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4575116878537309
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5164797685333147
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4591903773272795
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5549280686373576
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4596050461236727
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4569432755806212
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.43656771181480103
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5007265601534263
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.451536616461611
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4546774006552053
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5316877664633362
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.39659514311319377
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3446771921890657
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4678763518396039
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3842850951272501
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5286385990309652
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4967179341399719
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5071631540233783
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.44752612946714004
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.41250146927063847
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5268817994570919
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.36580115186879425
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.45971112216353927
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.427390383271134
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4873110674535159
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.419755456995137
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.37154621505707025
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5112654348861637
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3259301055300383
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.24598893927366586
+    },
+    {
+      "id": "xbd/images-w512-h512/sunda-tsunami/sunda-tsunami_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.40366558834536576
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.39369351351793
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4706453924334744
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4340831721263702
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5167700088558038
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.47810834091426585
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.423702103446068
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4376482796062841
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3680518278428035
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4975704418925706
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5402166437621941
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.400893227174696
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5238060837067859
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5380204005255639
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.47055884372394746
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.3369459205929558
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5070846919377734
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5227885399430047
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3513262884781914
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4622846169601973
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4447818283668244
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5436883515879759
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3520618420605777
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5848923137244845
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.6836688736018968
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4653076812055513
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.31061115702068354
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4025195721542217
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5184916916179256
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4621682046051929
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.38664590471779187
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.47949569823240157
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.47693779177546636
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.49559971933603747
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.6007902852306536
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5138957829137443
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.536320293454741
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5382702595186981
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.6641767542593692
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.6467577168894719
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.448089533774792
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4901638621033376
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3736466913869852
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.45375541316263956
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.3908948737366094
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4494843215113746
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4896659071713266
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.48589275376402014
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.43202078919328646
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.532957748182128
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5540469288150692
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5380219382468299
+    },
+    {
+      "id": "xbd/images-w512-h512/tuscaloosa-tornado/tuscaloosa-tornado_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.601399698659523
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000000_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3644061511492216
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000000_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5344167274739154
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000000_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.47980183110912294
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000000_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5183431779913795
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000001_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4906888523131192
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000001_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5615424979443611
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000001_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.43670942709959926
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000001_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5278704246377252
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000002_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4106405401377006
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000002_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5229741145610155
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000002_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5367032960440725
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000002_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4784196802193067
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000003_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.6138261474090565
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000003_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4274067181505009
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000003_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5833601670493205
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000003_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.47964042127183243
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000004_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4221592103162594
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000004_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5189490654930992
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000004_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.517599421403913
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000004_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5120506074412255
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000005_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.32970819342277785
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000005_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5236760739727874
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000005_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5363074275439024
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000005_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5104759257576271
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000006_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4460342389878241
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000006_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5824597739499121
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000006_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5820614065331762
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000006_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5416047122000828
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000007_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4646260887458414
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000007_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.4567442940947377
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000007_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.4374237185489228
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000007_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5772990000232845
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000008_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.7096314658915276
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000008_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5681247638932043
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000008_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.39614580309256825
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000008_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.6158469935400678
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000009_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.4016902750149838
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000009_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.5604653314888742
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000009_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.348652905686821
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000009_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.40210765481720045
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000010_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.3726250957394506
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000010_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.3837074216390689
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000010_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.32672825534216754
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000010_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.4869749631269193
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000011_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.522096069545595
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000011_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.46742333480229376
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000011_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.5387496089086499
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000011_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5396234660696653
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000012_pre_disaster_part1",
+      "empty_prediction": false,
+      "st5_scs": 0.5605042294841992
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000012_pre_disaster_part2",
+      "empty_prediction": false,
+      "st5_scs": 0.6533221445762674
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000012_pre_disaster_part3",
+      "empty_prediction": false,
+      "st5_scs": 0.560729994940508
+    },
+    {
+      "id": "xbd/images-w512-h512/woolsey-fire/woolsey-fire_00000012_pre_disaster_part4",
+      "empty_prediction": false,
+      "st5_scs": 0.5823828293717774
+    }
+  ],
+  "empty_prediction_count": 0,
+  "empty_prediction_policy": "zero semantic credit for empty captions; failure penalty, not embedding similarity; all IDs retained",
+  "status": "completed",
+  "wall_seconds": 329.55528661100016,
+  "gpu_name": "AMD Radeon RX 6800",
+  "peak_gpu_allocated_bytes": 9806586880,
+  "peak_gpu_reserved_bytes": 9909043200,
+  "means": {
+    "st5_scs": 0.46206935899779483
+  }
+}

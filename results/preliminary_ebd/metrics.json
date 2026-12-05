@@ -1,0 +1,30 @@
+{
+  "status": "completed",
+  "test_evaluated": true,
+  "pairs": 1863,
+  "models": {
+    "best": {
+      "pairs": 1863,
+      "BLEU_1_to_4": [
+        0.27782084690911185,
+        0.1488191174083307,
+        0.0855743899289191,
+        0.05354951024387195
+      ],
+      "ROUGE_L": 0.22425917963842992,
+      "mean_adjacent_repeat_fraction": 0.00025642670342945653,
+      "mean_repeated_trigram_fraction": 0.034915508352642226,
+      "mean_output_whitespace_tokens": 42.85238862050456,
+      "output_cap_reached": 0,
+      "distinct_caption_fraction": 0.97638217928073,
+      "epoch": 14
+    }
+  },
+  "wall_seconds": 1736.5537038889997,
+  "warning": "Reserved EBD test; checkpoint and greedy generation fixed before evaluation. Do not tune on these results. Text metrics do not establish visual correctness.",
+  "unmeasured": [
+    "METEOR",
+    "CIDEr-D",
+    "visual correctness"
+  ]
+}
