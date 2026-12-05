@@ -19,6 +19,14 @@ os.environ.setdefault('HF_HOME', str(Path(sys.prefix) / 'hf-cache'))
 os.environ.setdefault('MPLCONFIGDIR', str(Path(sys.prefix) / 'mpl-cache'))
 
 
+def failure_adjusted_values(prediction, values):
+    """No caption earns no semantic credit: explicit failure penalty, not cosine.
+
+    Nonempty caption scores and evaluator parameters are unchanged.
+    """
+    return {name:0.0 for name in values} if not prediction.strip() else values
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--predictions', type=Path, required=True)
@@ -75,7 +83,9 @@ def main():
     report = {'metric':a.metric, 'parameters':vars(a).copy(),
               'source_sha256':hashlib.sha256(raw).hexdigest(), 'test_evaluated':a.split == 'test',
               'versions':{n:importlib.metadata.version(n) for n in ['torch','transformers','sentence-transformers','bert-score']},
-              'max_token_length':max_length, 'truncated_texts':0, 'per_pair':[]}
+              'max_token_length':max_length, 'truncated_texts':0, 'per_pair':[],
+              'empty_prediction_count':sum(not r['prediction'].strip() for r in rows),
+              'empty_prediction_policy':'zero semantic credit for empty captions; failure penalty, not embedding similarity; all IDs retained'}
     report['parameters'] = {k:str(v) if isinstance(v,Path) else v for k,v in report['parameters'].items()}
     for start in range(0,len(rows),a.batch_size):
         if time.monotonic()-started >= a.max_seconds: break
@@ -85,6 +95,7 @@ def main():
         if a.metric=='bertscore':
             precision, recall, f1=model.score(c,refs)
             values=[{'precision':float(x),'recall':float(y),'f1':float(z)} for x,y,z in zip(precision,recall,f1)]
+            values=[failure_adjusted_values(text,v) for text,v in zip(c,values)]
             if not all(math.isfinite(v) for row in values for v in row.values()):
                 raise ValueError('Nonfinite BERTScore; stopping evaluation')
         else:
@@ -94,7 +105,8 @@ def main():
             if not np.isfinite(x).all() or not np.isfinite(y).all():
                 raise ValueError('Nonfinite embeddings; do not use this precision configuration')
             values=[{'st5_scs':float(abs(v)**3)} for v in (x.astype('float32')*y.astype('float32')).sum(axis=1).clip(-1,1)]
-        report['per_pair'].extend(dict(id=r['id'],**v) for r,v in zip(batch,values))
+            values=[failure_adjusted_values(text,v) for text,v in zip(c,values)]
+        report['per_pair'].extend(dict(id=r['id'],empty_prediction=not r['prediction'].strip(),**v) for r,v in zip(batch,values))
         print(json.dumps({'done':len(report['per_pair']),'total':len(rows),'seconds':round(time.monotonic()-started,1)}),flush=True)
     report['status']='completed' if len(report['per_pair'])==len(rows) else 'incomplete_time_limit'
     report['wall_seconds']=time.monotonic()-started

@@ -103,9 +103,13 @@ def infer(c,a):
     out=q.local(a.output);q.new_path(out)
     manifest=q.manifest(c);selected=q.select(manifest,a.action,getattr(a,'limit',None),c.get('test_set','all'))
     split='test' if a.action=='test' else 'val'
-    frozen=q.frozen(c,q.local(a.protocol)) if a.action=='test' else None
+    reused=[];resume=None
+    if a.action=='test' and getattr(a,'resume_evaluation',None):
+        frozen,reused,resume=q.resume_state(c,a)
+    else:
+        frozen=q.frozen(c,q.local(a.protocol)) if a.action=='test' else None
     out.mkdir(parents=True,exist_ok=False)
-    started=time.monotonic();predictions=[];failure=None
+    started=time.monotonic();predictions=list(reused);failure=None
     try:
         installed=q.versions()
         inventory=q.model_inventory(c)
@@ -126,8 +130,13 @@ def infer(c,a):
             'gpu_name':torch.cuda.get_device_name(0),'hip_version':torch.version.hip,
             'seconds_limit':a.seconds,'generation_input':'PIL pixels before/after and literal prompt only',
             'input_resampling':'PIL RGB resize BICUBIC, then Qwen smart_resize',
-            'frozen_protocol_sha256':frozen['freeze_sha256'] if frozen else None}
+            'frozen_protocol_sha256':frozen['freeze_sha256'] if frozen else None,
+            'empty_caption_policy':'record_and_continue', 'resume':resume}
         q.write_new(out/'protocol.json',protocol)
+        if resume:
+            print(json.dumps({'status':'verified_prefix_reused','reused_pairs':len(reused),
+                              'remaining_pairs':len(selected)-len(reused),
+                              'next_pair':selected[len(reused)]['id']}),flush=True)
         processor=AutoProcessor.from_pretrained(str(q.local(c['model_dir'])),local_files_only=True,
             trust_remote_code=False,min_pixels=c['min_pixels'],max_pixels=c['max_pixels'],use_fast=False)
         model=Qwen2_5_VLForConditionalGeneration.from_pretrained(str(q.local(c['model_dir'])),
@@ -154,7 +163,11 @@ def infer(c,a):
             execution_controls={'use_model_defaults': False,
                                 'explicit_generate_kwargs': options}))
         with (out/'qwen-predictions.jsonl').open('x',encoding='utf-8') as stream,torch.inference_mode():
-            for n,row in enumerate(selected,1):
+            # Copy the verified prefix, never regenerate or choose between outputs.
+            for saved in reused:
+                stream.write(json.dumps(saved,ensure_ascii=False)+'\n')
+            stream.flush()
+            for n,row in enumerate(selected[len(reused):],len(reused)+1):
                 if time.monotonic()-started>=a.seconds:raise TimeoutError('Orçamento de geração atingido')
                 tick=time.monotonic();images=[]
                 for field,phase in [('before','pre'),('after','post')]:
@@ -176,26 +189,31 @@ def infer(c,a):
                 ids=model.generate(**inputs,generation_config=gen,**options)
                 torch.cuda.synchronize();generation_seconds=time.monotonic()-gpu_tick
                 generated=ids[0,token_count:].tolist()
-                if not generated:raise ValueError('Geração vazia')
                 raw=processor.tokenizer.decode(generated,skip_special_tokens=True,clean_up_tokenization_spaces=False)
-                if not raw.strip():raise ValueError('Legenda vazia')
-                eos=gen.eos_token_id if isinstance(gen.eos_token_id,list) else [gen.eos_token_id]
-                ended=generated[-1] in eos
                 normalized=q.normalize_prediction(raw)
+                empty=not normalized.strip()
+                eos=gen.eos_token_id if isinstance(gen.eos_token_id,list) else [gen.eos_token_id]
+                ended=bool(generated) and generated[-1] in eos
                 prediction={'id':row['id'],'split':split,'before':row['before'],'after':row['after'],
                     'event':row['event'],'reference':row['caption'],'prediction':normalized,'raw_prediction':raw,
                     'model_id':c['model_id'],'model_revision':c['revision'],'generated_token_ids':generated,
                     'generated_tokens':len(generated),'input_tokens':token_count,'image_tokens':image_tokens,
                     'ended_with_eos':ended,'output_cap_reached':not ended and len(generated)>=c['max_new_tokens'],
-                    'stop_reason':'eos' if ended else 'length_limit','repetition':q.repetition(normalized.split()),
+                    'stop_reason':'empty_caption' if empty else ('eos' if ended else 'length_limit'),
+                    'generation_failure':'empty_caption' if empty else None,
+                    'repetition':q.repetition(normalized.split()),
                     'image_grid_thw':grids,'effective_image_hw':[[g[1]*processor.image_processor.patch_size,g[2]*processor.image_processor.patch_size] for g in grids],
                     'generation_seconds':generation_seconds,'pair_wall_seconds':time.monotonic()-tick,
                     'peak_gpu_allocated_bytes':torch.cuda.max_memory_allocated(),
                     'peak_gpu_reserved_bytes':torch.cuda.max_memory_reserved()}
                 predictions.append(prediction);stream.write(json.dumps(prediction,ensure_ascii=False)+'\n');stream.flush()
                 del inputs,ids,images
-                print(json.dumps({'done':n,'total':len(selected),'seconds':round(time.monotonic()-started,1)}),flush=True)
+                print(json.dumps({'done':n,'total':len(selected),'seconds':round(time.monotonic()-started,1),
+                                  'empty_caption':empty}),flush=True)
         q.write_new(out/'qwen-predictions.json',predictions)
+        q.write_new(out/'pair-failures.json',[{'id':r['id'],'reason':'empty_caption',
+            'raw_prediction':r['raw_prediction'],'generated_token_ids':r['generated_token_ids']}
+            for r in predictions if r.get('generation_failure')])
     except BaseException as exc:
         failure=exc
         q.write_new(out/'failure.json',{'type':type(exc).__name__,'detail':str(exc),
@@ -203,11 +221,15 @@ def infer(c,a):
             'completed_pairs':len(predictions),'finished_at':q.now()})
         raise
     finally:
+        empty_count=sum(not r['prediction'].strip() for r in predictions)
         value={'status':'incomplete' if failure else 'completed','completed_pairs':len(predictions),
             'requested_pairs':len(selected),'wall_seconds':time.monotonic()-started,
             'finished_at':q.now(),'test_evaluated':split=='test' and bool(predictions),
             'output_cap_reached':sum(r['output_cap_reached'] for r in predictions),
-            'failure_count':1 if failure else 0}
+            'failure_count':empty_count+int(failure is not None),
+            'empty_caption_count':empty_count,'successfully_captioned_pairs':len(predictions)-empty_count,
+            'reused_pairs':len(reused),'session_processed_pairs':len(predictions)-len(reused),
+            'completion_policy':'completed means every requested pair processed, not zero caption failures'}
         if not failure:value['predictions_sha256']=q.digest(out/'qwen-predictions.json')
         if predictions:
             value['mean_pair_seconds']=sum(r['pair_wall_seconds'] for r in predictions)/len(predictions)
@@ -228,11 +250,15 @@ def main():
     for name in ('smoke','validation','test'):
         a=sub.add_parser(name);a.add_argument('--output',required=True);a.add_argument('--seconds',type=int,required=True)
         if name=='validation':a.add_argument('--limit',type=int)
-        if name=='test':a.add_argument('--protocol',required=True);a.add_argument('--allow-test',action='store_true')
+        if name=='test':
+            a.add_argument('--protocol',required=True);a.add_argument('--allow-test',action='store_true')
+            a.add_argument('--resume-evaluation');a.add_argument('--source-archive')
     a=p.parse_args();c=q.configuration(a.config)
     # Offline guarantee also holds when worker is invoked directly.
     if a.action!='download':os.environ.update(HF_HUB_OFFLINE='1',TRANSFORMERS_OFFLINE='1',HF_HUB_DISABLE_TELEMETRY='1')
     if a.action=='test' and not a.allow_test:p.error('Teste requer --allow-test')
+    if a.action=='test' and bool(a.resume_evaluation) != bool(a.source_archive):
+        p.error('Retomada exige --resume-evaluation e --source-archive juntos')
     if a.action=='environment':environment(c)
     elif a.action=='download':download(c)
     elif a.action=='basic':basic(c,a)

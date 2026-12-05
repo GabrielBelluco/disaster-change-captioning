@@ -3,9 +3,9 @@ import sys
 
 
 def main():
-    commands = ('chg2cap', 'qwen', 'freeze', 'prepare', 'extract', 'download-metrics')
+    commands = ('chg2cap', 'qwen', 'freeze', 'prepare', 'extract', 'download-metrics', 'cases')
     if len(sys.argv) < 2 or sys.argv[1] in ('-h', '--help'):
-        print('Usage: python -m captioning {chg2cap,qwen,freeze,prepare,extract,download-metrics} --help')
+        print('Usage: python -m captioning {chg2cap,qwen,freeze,prepare,extract,download-metrics,cases} --help')
         return
     command = sys.argv.pop(1)
     if command not in commands:
@@ -20,6 +20,8 @@ def main():
         from captioning.extract import main as execute
     elif command == 'download-metrics':
         from captioning.download import main as execute
+    elif command == 'cases':
+        from captioning.cases import main as execute
     else:
         from captioning.prepare import main as execute
     execute()

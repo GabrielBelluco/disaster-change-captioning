@@ -23,6 +23,10 @@ PINNED = {'torch': '2.4.0+rocm6.1', 'torchvision': '0.19.0+rocm6.1',
           'transformers': '4.51.3', 'accelerate': '1.6.0',
           'huggingface-hub': '0.30.2', 'tokenizers': '0.21.1',
           'safetensors': '0.5.3', 'numpy': '1.26.4', 'Pillow': '12.0.0'}
+PUBLISHED_REVISIONS = {
+    'Qwen/Qwen2.5-VL-3B-Instruct': '66285546d2b821cf421d4f5eb2576359d3770cd3',
+    'BiliSakura/RSCCM': 'f6e0bf06a04602dfbe831d4f9c1ee3670cdf2b27',
+}
 
 
 def local(value):
@@ -214,18 +218,29 @@ def model_inventory(c, verify=True):
     return inventory
 
 
-def validate_evaluation(c, directory, require_full=False):
+def validate_evaluation(c, directory, require_full=False, _expected_code=None):
     status = read(directory / 'status.json')
     protocol = read(directory / 'protocol.json')
     rows = read(directory / 'qwen-predictions.json')
     if status['status'] != 'completed' or status['completed_pairs'] != len(rows):
         raise ValueError('Geração incompleta')
-    if protocol['configuration'] != c or protocol['code_sha256'] != source_hashes(c):
+    if protocol['configuration'] != c or protocol['code_sha256'] != (_expected_code or source_hashes(c)):
         raise ValueError('Configuração/código mudou desde a geração')
     if digest(directory / 'qwen-predictions.json') != status['predictions_sha256']:
         raise ValueError('Predições foram modificadas')
-    if not rows or len({r['id'] for r in rows}) != len(rows) or any(not r['raw_prediction'].strip() for r in rows):
+    if not rows or len({r['id'] for r in rows}) != len(rows):
         raise ValueError('IDs duplicados ou legenda vazia')
+    for row in rows:
+        empty = not row['prediction'].strip()
+        if (empty and normalize_prediction(row['raw_prediction']) != '') or (not empty and not row['raw_prediction'].strip()):
+            raise ValueError('Texto bruto e legenda normalizada inconsistentes')
+        if empty and (row.get('generation_failure') != 'empty_caption' or row['prediction'] != '' or
+                      protocol.get('empty_caption_policy') != 'record_and_continue'):
+            raise ValueError('Legenda vazia sem registro explícito de falha')
+        if not empty and row.get('generation_failure') is not None:
+            raise ValueError('Falha inconsistente com legenda não vazia')
+    if status.get('empty_caption_count', 0) != sum(not r['prediction'].strip() for r in rows):
+        raise ValueError('Contagem de legendas vazias inconsistente')
     split = protocol['split']
     expected = select(manifest(c),'test' if split=='test' else 'validation',test_set=c.get('test_set','all'))
     matched=expected if require_full else [r for r in expected if r['id'] in {p['id'] for p in rows}]
@@ -239,22 +254,159 @@ def validate_evaluation(c, directory, require_full=False):
     return protocol, rows
 
 
-def frozen(c, path):
+def frozen(c, path, _expected_code=None):
     f = read(path)
     stored = f.pop('freeze_sha256', None)
     if stored != object_digest(f) or f['status'] != 'frozen_before_test':
         raise ValueError('Protocolo congelado inválido/modificado')
-    if f['configuration'] != c or f['code_sha256'] != source_hashes(c):
+    if f['configuration'] != c or f['code_sha256'] != (_expected_code or source_hashes(c)):
         raise ValueError('Configuração/código difere do protocolo congelado')
-    # Bind to original validation evidence, not just a boolean flag.
+    # Legacy protocols still require full validation. Published-weight mode is
+    # explicit and binds a real operational pilot; it never calls it full validation.
+    mode = f.get('protocol_mode', 'validation_complete')
     validation = local(f['validation'])
-    protocol, rows = validate_evaluation(c, validation, require_full=True)
-    if protocol['split'] != 'val' or any(r['output_cap_reached'] for r in rows):
-        raise ValueError('Validação congelada inválida ou truncada')
+    protocol, rows = freeze_evidence(c, validation, mode, _expected_code=_expected_code)
     if digest(validation/'qwen-predictions.json') != f['validation_predictions_sha256']:
         raise ValueError('Evidência da validação mudou')
+    if mode == 'published_fixed' and not f.get('policy_note', '').strip():
+        raise ValueError('Protocolo publicado exige declaração explícita da política')
+    if 'test_ids_sha256' in f:
+        chosen = select(manifest(c), 'test', test_set=c.get('test_set', 'all'))
+        if len(chosen) != f['test_pairs'] or object_digest([r['id'] for r in chosen]) != f['test_ids_sha256']:
+            raise ValueError('IDs do teste diferem do protocolo congelado')
     f['freeze_sha256'] = stored
     return f
+
+
+def freeze_evidence(c, directory, mode, _expected_code=None):
+    """Selection after full validation OR fixed published weights with a pilot.
+
+    The second mode changes the experimental policy, not weights or generation.
+    It must be chosen before this model's test predictions; hashes/IDs/caps remain
+    mandatory. It cannot prove that a person never consulted another model's test.
+    """
+    if mode not in ('validation_complete', 'published_fixed'):
+        raise ValueError('Modo de protocolo desconhecido')
+    if mode == 'published_fixed' and PUBLISHED_REVISIONS.get(c['model_id']) != c['revision']:
+        raise ValueError('Modo publicado exige revisão publicada fixada, sem pesos locais ajustados')
+    protocol, rows = validate_evaluation(c, directory, require_full=mode == 'validation_complete',
+                                        _expected_code=_expected_code)
+    actions = ('validation',) if mode == 'validation_complete' else ('smoke', 'validation')
+    if protocol['split'] != 'val' or protocol['action'] not in actions or any(r['output_cap_reached'] for r in rows):
+        raise ValueError('Freeze requer evidência de validação sem saídas truncadas')
+    if mode == 'published_fixed' and len(rows) < 2:
+        raise ValueError('Modo publicado exige pelo menos dois pares operacionais de validação')
+    if any(r.get('generation_failure') for r in rows):
+        raise ValueError('Freeze não admite piloto com falhas de geração')
+    return protocol, rows
+
+
+def inference_contract(source):
+    """AST of the unchanged loading, image input and generation statements.
+
+    Resume repairs bookkeeping only; it must not change how captions are made.
+    Ignore line numbers/comments, but compare every inference expression here.
+    """
+    import ast
+    infer = next(n for n in ast.parse(source).body if isinstance(n, ast.FunctionDef) and n.name == 'infer')
+    body = next(n.body for n in infer.body if isinstance(n, ast.Try))
+    def assigned(node, name):
+        return isinstance(node, ast.Assign) and any(isinstance(t, ast.Name) and t.id == name for t in node.targets)
+    start = next(i for i, n in enumerate(body) if assigned(n, 'processor'))
+    end = next(i for i in range(start, len(body)) if isinstance(body[i], ast.With))
+    loop = next(n for n in body[end].body if isinstance(n, ast.For) and
+                any(assigned(statement, 'raw') for statement in n.body))
+    stop = next(i for i, n in enumerate(loop.body) if assigned(n, 'raw'))
+    prefix = [n for n in loop.body[:stop+1]
+              if not (isinstance(n, ast.If) and isinstance(n.test, ast.UnaryOp) and
+                      isinstance(n.test.operand, ast.Name) and n.test.operand.id == 'generated')]
+    setup = [n for n in body[:start] if ast.unparse(n).startswith(('torch.', 'import torch', 'from PIL', 'from transformers'))]
+    return ast.dump(ast.Module(body=setup+body[start:end]+prefix, type_ignores=[]), include_attributes=False)
+
+
+def verify_resume_archive(c, archive, old_hashes):
+    """Verify the original source snapshot, not an arbitrary hash bypass."""
+    import ast
+    import tarfile
+    current = source_hashes(c)
+    changed = {name for name in old_hashes if old_hashes[name] != current.get(name)}
+    allowed = {'captioning/qwen.py', 'captioning/qwen_worker.py', 'captioning/semantic.py'}
+    if set(current) != set(old_hashes) or not changed <= allowed:
+        raise ValueError('Retomada admite apenas correção do executor e tratamento de legendas vazias')
+    sources = {}
+    with tarfile.open(archive) as tar:
+        names = [member.name for member in tar.getmembers()]
+        for name, expected in old_hashes.items():
+            path = Path(name)
+            member = str(path.relative_to(ROOT)) if path.is_absolute() else name
+            if names.count(member) != 1:
+                raise ValueError('Arquivo original ausente/duplicado no snapshot: '+member)
+            info = tar.getmember(member)
+            if not info.isfile() or info.size > 16*1024**2:
+                raise ValueError('Fonte inválida no snapshot: '+member)
+            raw = tar.extractfile(info).read()
+            if hashlib.sha256(raw).hexdigest() != expected:
+                raise ValueError('Hash original divergente no snapshot: '+member)
+            if name in allowed:
+                sources[name] = raw.decode('utf-8')
+    if inference_contract(sources['captioning/qwen_worker.py']) != inference_contract(read_source('captioning/qwen_worker.py')):
+        raise ValueError('Carregamento, entrada ou geração mudou: não retomar como o mesmo experimento')
+    protected = ('configuration', 'manifest', 'select', 'compare_inputs', 'repetition',
+                 'normalize_prediction', 'messages', 'model_inventory', 'versions')
+    def functions(source):
+        return {n.name: ast.dump(n, include_attributes=False) for n in ast.parse(source).body
+                if isinstance(n, ast.FunctionDef)}
+    before, after = functions(sources['captioning/qwen.py']), functions(read_source('captioning/qwen.py'))
+    if any(before[name] != after[name] for name in protected):
+        raise ValueError('Contrato de dados/modelo/normalização mudou')
+    before, after = functions(sources['captioning/qwen_worker.py']), functions(read_source('captioning/qwen_worker.py'))
+    if any(before[name] != after[name] for name in ('placement_options', 'generation_options')):
+        raise ValueError('Precisão, distribuição de pesos ou parâmetros de geração mudaram')
+    return sorted(changed)
+
+
+def read_source(name):
+    return local(name).read_text(encoding='utf-8')
+
+
+def resume_state(c, a):
+    """Validate an immutable partial prefix and record the post-failure repair.
+
+    The historical frozen protocol is never rewritten or labelled newly frozen.
+    Output goes to a new directory; saved captions are reused without inference.
+    """
+    directory, archive = local(a.resume_evaluation), local(a.source_archive)
+    protocol, status = read(directory/'protocol.json'), read(directory/'status.json')
+    old_code = protocol['code_sha256']
+    changed = verify_resume_archive(c, archive, old_code)
+    f = frozen(c, local(a.protocol), _expected_code=old_code)
+    if (protocol['action'] != 'test' or protocol['split'] != 'test' or
+            protocol['configuration'] != c or protocol['versions'] != f['versions'] or
+            protocol['model_inventory_sha256'] != f['model_inventory_sha256'] or
+            protocol['frozen_protocol_sha256'] != f['freeze_sha256'] or status['status'] != 'incomplete'):
+        raise ValueError('Execução parcial não corresponde ao teste congelado original')
+    selected = select(manifest(c), 'test', test_set=c.get('test_set','all'))
+    rows = [json.loads(line) for line in (directory/'qwen-predictions.jsonl').read_text().splitlines() if line.strip()]
+    if (not rows or len(rows) >= len(selected) or status['completed_pairs'] != len(rows) or
+            status.get('requested_pairs') != len(selected) or
+            [r['id'] for r in rows] != [r['id'] for r in selected[:len(rows)]]):
+        raise ValueError('Prefixo parcial incompleto, duplicado ou fora de ordem')
+    compare_inputs(selected[:len(rows)], rows)
+    if any(not r['raw_prediction'].strip() or r['model_id'] != c['model_id'] or
+           r['model_revision'] != c['revision'] for r in rows):
+        raise ValueError('Prefixo parcial contém falha ou modelo diferente')
+    failure = read(directory/'failure.json')
+    if failure['completed_pairs'] != len(rows) or failure['pair_id'] != selected[len(rows)]['id']:
+        raise ValueError('Falha não corresponde ao próximo par do prefixo')
+    evidence = {'original_evaluation':str(directory.resolve()), 'reused_pairs':len(rows),
+                'original_protocol_sha256':digest(directory/'protocol.json'),
+                'original_status_sha256':digest(directory/'status.json'),
+                'original_predictions_sha256':digest(directory/'qwen-predictions.jsonl'),
+                'original_failure':failure, 'original_failure_sha256':digest(directory/'failure.json'),
+                'source_archive':str(archive.resolve()), 'source_archive_sha256':digest(archive),
+                'changed_executor_files':changed,
+                'repair_policy':'Operational repair after test started; same weights/prompt/generation. Retry next failed pair once, then record empty captions and continue. Never select best of repeated outputs.'}
+    return f, rows, evidence
 
 
 def parser():
@@ -276,9 +428,15 @@ def parser():
         if name in ('test',):
             a.add_argument('--allow-test', action='store_true')
             a.add_argument('--protocol', required=True)
+            a.add_argument('--resume-evaluation', help='Pasta parcial original; reaproveitar prefixo em uma pasta nova')
+            a.add_argument('--source-archive', help='Snapshot original com os hashes do protocolo anterior')
         if name == 'freeze':
             a.add_argument('--validation', required=True)
             a.add_argument('--output', required=True, help='Arquivo JSON novo de protocolo congelado')
+            a.add_argument('--mode', choices=('validation_complete', 'published_fixed'),
+                           default='validation_complete',
+                           help='Padrão: validação completa; published_fixed: pesos publicados fixos e piloto operacional')
+            a.add_argument('--policy-note', help='Com published_fixed, declarar ausência de seleção pelo teste e limites do piloto')
         if name in ('metrics', 'compare'):
             a.add_argument('--evaluation', required=True)
             a.add_argument('--output', required=True, help='Pasta nova')
@@ -318,10 +476,10 @@ def worker_command(a, c):
     python = local(c['environment']) / 'bin/python'
     cmd = [str(python), '-B', '-u', str(ROOT/'captioning/qwen_worker.py'), '--config', str(local(a.config)),
            a.action]
-    for name in ('output', 'seconds', 'limit', 'protocol'):
+    for name in ('output', 'seconds', 'limit', 'protocol', 'resume_evaluation', 'source_archive'):
         value = getattr(a, name, None)
         if value is not None:
-            cmd += ['--'+name.replace('_','-'), str(local(value)) if name in ('output','protocol') else str(value)]
+            cmd += ['--'+name.replace('_','-'), str(local(value)) if name in ('output','protocol','resume_evaluation','source_archive') else str(value)]
     if getattr(a, 'allow_test', False): cmd += ['--allow-test']
     return cmd
 
@@ -360,10 +518,14 @@ def main(argv=None):
         raise ValueError('Limite inválido')
     if a.action=='test' and not a.allow_test:
         raise ValueError('Teste exige --allow-test e protocolo congelado')
+    if a.action=='test' and bool(a.resume_evaluation) != bool(a.source_archive):
+        raise ValueError('Retomada exige --resume-evaluation e --source-archive juntos')
     if hasattr(a,'output'): new_path(local(a.output))
     if a.dry_run:
         # Test still checks its immutable gate; no model or validation weights loaded.
-        if a.action=='test': frozen(c,local(a.protocol))
+        if a.action=='test':
+            if a.resume_evaluation: resume_state(c,a)
+            else: frozen(c,local(a.protocol))
         print(json.dumps(plan(a,c),indent=2,ensure_ascii=False)); return
     if a.action in ('setup','download') and not a.execute:
         raise ValueError('Use --dry-run para planejar ou --execute para instalar/baixar explicitamente')
@@ -373,7 +535,9 @@ def main(argv=None):
     elif a.action=='check': check(c,a.verify_images)
     elif a.action=='freeze': freeze(c,a)
     elif a.action in ('smoke','validation','test'):
-        if a.action=='test': frozen(c,local(a.protocol))
+        if a.action=='test':
+            if a.resume_evaluation: resume_state(c,a)
+            else: frozen(c,local(a.protocol))
         command=worker_command(a,c)
         print(shlex.join(command),flush=True)
         try: bounded(command,a.seconds)
@@ -431,9 +595,11 @@ def check(c, all_images=False):
 
 def freeze(c,a):
     directory=local(a.validation)
-    protocol,rows=validate_evaluation(c,directory,require_full=True)
-    if protocol['split']!='val' or protocol['action']!='validation' or any(r['output_cap_reached'] for r in rows):
-        raise ValueError('Freeze requer validação completa, sem saídas truncadas; ajuste somente na validação')
+    mode = getattr(a, 'mode', 'validation_complete')
+    note = getattr(a, 'policy_note', None)
+    if mode == 'published_fixed' and (not isinstance(note, str) or not note.strip()):
+        raise ValueError('Modo publicado exige --policy-note explícito; não chamar o piloto de validação completa')
+    protocol,rows=freeze_evidence(c,directory,mode)
     inventory=model_inventory(c)
     if protocol['model_inventory_sha256']!=object_digest(inventory):
         raise ValueError('Pesos diferentes dos usados na validação')
@@ -442,6 +608,11 @@ def freeze(c,a):
         'model_inventory_sha256':object_digest(inventory),'validation':str(directory.resolve()),
         'validation_predictions_sha256':digest(directory/'qwen-predictions.json'),
         'test_policy':f"Fixed {c.get('test_set','all')} test IDs; do not tune from test; no references/metadata in model input."}
+    chosen = select(manifest(c), 'test', test_set=c.get('test_set', 'all'))
+    value.update(protocol_mode=mode, policy_note=note if mode == 'published_fixed' else None,
+                 validation_pairs=len(rows),
+                 complete_validation=len(rows) == c['expected_counts']['val'],
+                 test_pairs=len(chosen), test_ids_sha256=object_digest([r['id'] for r in chosen]))
     value['freeze_sha256']=object_digest(value)
     target=local(a.output);target.parent.mkdir(parents=True,exist_ok=True);write_new(target,value)
     print('Protocolo congelado:',target)
@@ -457,6 +628,7 @@ def basic_metrics(rows):
     bleu,by_bleu=Bleu(4).compute_score(refs,hyps)
     rouge,by_rouge=Rouge().compute_score(refs,hyps)
     score={'pairs':len(rows),'BLEU_1_to_4':bleu,'ROUGE_L':float(rouge),
+        'empty_caption_count':sum(not r['prediction'].strip() for r in rows),
         'mean_adjacent_repeat_fraction':sum(r['repetition']['adjacent_repeat_fraction'] for r in rows)/len(rows),
         'mean_repeated_trigram_fraction':sum(r['repetition']['repeated_trigram_fraction'] for r in rows)/len(rows),
         'mean_output_whitespace_tokens':sum(len(r['prediction'].split()) for r in rows)/len(rows),
@@ -481,7 +653,9 @@ def run_metrics(c,a):
         if not (local(metric_config[key])/'model.safetensors').is_file(): raise ValueError('Peso semântico local ausente')
     out.mkdir(parents=True,exist_ok=False)
     write_new(out/'workflow.json',{'configuration':metric_config,'commands':commands,
-        'predictions_sha256':digest(directory/'qwen-predictions.json'),'evaluator_code_sha256':source_hashes(c)})
+        'predictions_sha256':digest(directory/'qwen-predictions.json'),'evaluator_code_sha256':source_hashes(c),
+        'empty_caption_count':sum(not r['prediction'].strip() for r in rows),
+        'empty_caption_policy':'All IDs retained; zero semantic credit for empty captions. Operational policy adopted after the first empty response, not frozen before test.'})
     try:
         # Reuse existing ROCm Python only for numpy-backed historical scorers; no model/GPU.
         cmd=[str(local(metric_config['training_python'])),'-B',str(ROOT/'captioning/qwen_worker.py'),
@@ -490,7 +664,13 @@ def run_metrics(c,a):
         for command in commands:
             print(shlex.join(command),flush=True);bounded(command,a.seconds)
         rscc.summarize(out,out)
+        empty_count=sum(not r['prediction'].strip() for r in rows)
+        with (out/'RESUMO.md').open('a',encoding='utf-8') as report:
+            report.write(f'\nLegendas vazias: {empty_count} / {len(rows)}; todos os IDs permanecem no denominador.\n'
+                         'ST5-SCS e BERTScore atribuem zero às legendas vazias: penalidade explícita de falha, não similaridade medida. '
+                         'A política de tratamento de falhas foi adotada após a primeira resposta vazia; pesos, prompt e geração não foram ajustados.\n')
         write_new(out/'status.json',{'status':'completed','pairs':len(rows),'finished_at':now(),
+            'empty_caption_count':empty_count,
             'reports_sha256':{name:digest(out/name) for name in ['metrics.json','qwen-meteor.json','qwen-st5-scs.json','qwen-bertscore.json']}})
     except BaseException as exc:
         write_new(out/'status.json',{'status':'incomplete','reason':type(exc).__name__,'detail':str(exc)})
@@ -549,7 +729,8 @@ def compare(c,a):
     pairs=[]
     for row in rows:
         value={'id':row['id'],'split':split,'event':row['event'],'reference':row['reference'],
-               'qwen_prediction':row['prediction'],'chg2cap_prediction':old_by_id[row['id']]['prediction']}
+               'qwen_prediction':row['prediction'],'chg2cap_prediction':old_by_id[row['id']]['prediction'],
+               'qwen_generation_failure':row.get('generation_failure')}
         for model in pair_maps:
             value[model]={m:pair_maps[model][m][row['id']] for m in pair_maps[model]}
             value[model]['basic']=basic_maps[model][row['id']]
@@ -562,6 +743,7 @@ def compare(c,a):
     out.mkdir(parents=True,exist_ok=False)
     write_new(out/'comparison.json',{'status':'completed','split':split,'pairs':len(rows),
         'comparison_model_id':c['model_id'],'comparison_model_revision':c['revision'],
+        'empty_caption_count':qbasic.get('empty_caption_count',0),
         'test_set':c.get('test_set','all') if split=='test' else None,
         'qwen_predictions_sha256':digest(directory/'qwen-predictions.json'),
         'chg2cap_predictions_sha256':digest(base_path),'models':summaries,'per_pair':pairs})
@@ -570,6 +752,7 @@ def compare(c,a):
         '|---|---:|---:|---:|---:|---:|---:|']
     for model,values in summaries.items(): lines.append('| '+model+' | '+' | '.join(f'{v:.6f}' for v in values.values())+' |')
     lines+=['',f"Modelo comparado: {c['model_id']} (revisão {c['revision']}).",
+        f"Legendas vazias: {qbasic.get('empty_caption_count',0)} / {len(rows)}. Incluídas no denominador; ST5/BERTScore recebem zero nesses pares (política explícita de falhas).",
         'Chg2Cap com treino local, RSCCM ajustado pelos autores e Qwen generalista possuem históricos de treinamento diferentes.',
         'Apenas imagens entram no modelo. Referências sintéticas podem conter informação de metadados.',
         'Resolução de entrada registrada no protocolo; pixels efetivos Qwen constam das predições.',
@@ -599,7 +782,8 @@ def gallery(path,c,rows):
         lines.append('</div>')
         for name in ('reference','chg2cap_prediction','qwen_prediction'):
             title=c['model_id'] if name=='qwen_prediction' else name
-            lines.append('<h3>'+esc(title)+'</h3><p>'+esc(row[name])+'</p>')
+            text = '[Falha: o modelo não gerou legenda]' if name=='qwen_prediction' and row.get('qwen_generation_failure') else row[name]
+            lines.append('<h3>'+esc(title)+'</h3><p>'+esc(text)+'</p>')
         lines.append('</article>')
     path.write_text('\n'.join(lines)+'</html>\n')
 
