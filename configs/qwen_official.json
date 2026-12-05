@@ -1,0 +1,41 @@
+{
+  "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "model_dir": ".venv/qwen-models/Qwen2.5-VL-3B-Instruct",
+  "environment": ".venv/qwen-rocm",
+  "source_environment": "venv_rocm",
+  "requirements": "configs/qwen_requirements.txt",
+  "constraints": "configs/qwen_constraints.txt",
+  "prepared": "data/RSCC/prepared/rscc-full-v1",
+  "image_root": "configs/rscc_image_roots.json",
+  "manifest_sha256": "cdd3753cf7bce054cba0567786916774ad268175cfbf178dd573e17e32a25024",
+  "expected_counts": {
+    "test": 4119,
+    "train": 52276,
+    "val": 5956
+  },
+  "prompt": "Give change description between two satellite images.\nOutput answer in a news style with a few sentences using precise phrases separated by commas.",
+  "image_size": 512,
+  "min_pixels": 3136,
+  "max_pixels": 262144,
+  "dtype": "float16",
+  "attention": "eager",
+  "batch_size": 1,
+  "max_new_tokens": 512,
+  "do_sample": false,
+  "num_beams": 1,
+  "repetition_penalty": 1.0,
+  "seed": 7,
+  "threads": 4,
+  "metrics_config": "configs/captioning_rscc_full.json",
+  "chg2cap_validation": "output/rscc/rscc-full-validation-v1/best-predictions.json",
+  "chg2cap_test": "output/rscc/rscc-full-test-v1/best-predictions.json",
+  "chg2cap_validation_scores": "output/rscc/rscc-full-validation-v1/scores",
+  "chg2cap_test_scores": "output/rscc/rscc-full-test-v1/scores",
+  "sources": [
+    "EBD",
+    "xbd"
+  ],
+  "test_set": "official",
+  "expected_test_pairs": 988
+}

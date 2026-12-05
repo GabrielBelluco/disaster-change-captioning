@@ -1,0 +1,27 @@
+{
+  "status": "inputs_validated_no_inference",
+  "scope": "all",
+  "pairs": 1863,
+  "models": {
+    "best": {
+      "epoch": 14,
+      "steps": 203392,
+      "checkpoint": "output/rscc/ebd-resume-v1/best.pth",
+      "sha256": "5982e946ef942a76b683f6f03df37a9d4b3f4628a62b4c6ef26a110eb8da849c",
+      "training_validation_loss": 2.9138828961593273
+    }
+  },
+  "test_evaluated": false,
+  "generation_limit": 551,
+  "selection_seed": 17,
+  "per_event": 2,
+  "include_earlier_probes": false,
+  "manifest_sha256": "3b9addc4e8e7451c7097f948dbe80276a96cb72d5bf4f8b8adfa8b91bdc73c13",
+  "vocab_sha256": "3aabaa2a81d32d3d704d4d71a8d77353943fd373742fbb5f9d075f1257712d96",
+  "max_eval_seconds": 7200,
+  "budget_scope": "Soft wall budget from process preparation; checked between images. One generation/save can overrun.",
+  "warning": "Reserved EBD test; checkpoint and greedy generation fixed before evaluation. Do not tune on these results. Text metrics do not establish visual correctness.",
+  "script_sha256": "38629b8c7ccbc582343f4e4be54c0f34be6136d94306aa0bf800173d3635dfb4",
+  "split": "test",
+  "test_authorized": true
+}

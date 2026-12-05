@@ -63,11 +63,11 @@ def assign_full_splits(rows, previous, official_test_ids, seed=17, policy='legac
 def bound_model_configs(prepared, image_root, audit):
     """Derived run configs, not edits to historical templates or guessed hashes."""
     root = Path(__file__).resolve().parents[1]
-    reference = json.loads((root/'configs/captioning_rsccm.json').read_text())
+    reference = json.loads((root/'configs/rsccm_official.json').read_text())
     chg = json.loads((root/'configs/captioning_rscc_full.json').read_text())
     chg.update(prepared=str(prepared.resolve()),image_root=str(image_root.resolve()),test_set='official')
     write_json(prepared/'chg2cap-config.json',chg)
-    for label, template in (('qwen','captioning_qwen.json'),('rsccm','captioning_rsccm.json')):
+    for label, template in (('qwen','qwen_official.json'),('rsccm','rsccm_official.json')):
         config = json.loads((root/'configs'/template).read_text())
         for key in ('prompt','image_size','min_pixels','max_pixels','max_new_tokens','do_sample','num_beams','repetition_penalty'):
             config[key] = reference[key]

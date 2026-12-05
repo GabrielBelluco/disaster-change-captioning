@@ -411,7 +411,7 @@ def resume_state(c, a):
 
 def parser():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--config', default='configs/captioning_qwen.json')
+    p.add_argument('--config', default='configs/qwen_official.json')
     s = p.add_subparsers(dest='action', required=True)
     for name in ('setup', 'download', 'check', 'smoke', 'validation', 'freeze', 'test', 'metrics', 'compare'):
         a = s.add_parser(name)

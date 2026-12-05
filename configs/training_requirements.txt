@@ -1,0 +1,6 @@
+# Install Torch/torchvision from the ROCm index first; see README.md.
+numpy==1.26.4
+Pillow==12.0.0
+einops==0.8.1
+# Decode downloaded xBD GeoTIFFs without rasterio/GDAL or intermediate copies.
+tifffile==2025.10.16

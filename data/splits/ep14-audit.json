@@ -1,0 +1,34 @@
+{
+  "scope": "EBD",
+  "pairs": 18215,
+  "seed": 17,
+  "annotations_sha256": "96be5cd62f51910caabee011e00ce973fd817dbd256adb338cca154a7924421e",
+  "max_length": 551,
+  "vocab_size": 6379,
+  "splits": {
+    "test": 1863,
+    "train": 14528,
+    "val": 1824
+  },
+  "events": {
+    "EARTHQUAKE-TURKEY": 944,
+    "HURRICANE-DELTA": 1364,
+    "HURRICANE-DORIAN": 540,
+    "HURRICANE-IAN": 5641,
+    "HURRICANE-IDA": 2638,
+    "HURRICANE-IRMA": 788,
+    "HURRICANE-LAURA": 764,
+    "MOUNT-SEMERU-ERUPTION": 592,
+    "PAKISTAN-FLOODING": 3540,
+    "STVINCENT-VOLCANO": 516,
+    "TEXAS-TORNADOES": 454,
+    "TONGA-VOLCANO": 434
+  },
+  "preserve_manifests": {
+    "data/RSCC/prepared/expanded-v1/manifest.jsonl": "47514ffa4c48ea3658d85331af7178cdde6b76cc854ff7b1cdc5434d6461210c"
+  },
+  "official_test_ids_sha256": null,
+  "official_test_provenance": "User must verify authorship of supplied ID list; counts alone do not prove provenance.",
+  "split_policy": "Preserve prior/official assignments by connected scene/pixel group; remaining hash buckets ~80/10/10.",
+  "warning": "Internal splits, not exact reproduction of official training split. No geographic-independence guarantee. No training performed."
+}

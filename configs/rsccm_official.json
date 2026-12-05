@@ -1,0 +1,46 @@
+{
+  "model_id": "BiliSakura/RSCCM",
+  "revision": "f6e0bf06a04602dfbe831d4f9c1ee3670cdf2b27",
+  "model_dir": "models-local/RSCCM",
+  "environment": ".venv/qwen-rocm",
+  "source_environment": "venv_rocm",
+  "requirements": "configs/qwen_requirements.txt",
+  "constraints": "configs/qwen_constraints.txt",
+  "prepared": "data/RSCC/prepared/rscc-full-v1",
+  "image_root": "configs/rscc_image_roots.json",
+  "manifest_sha256": "cdd3753cf7bce054cba0567786916774ad268175cfbf178dd573e17e32a25024",
+  "expected_counts": {
+    "test": 4119,
+    "train": 52276,
+    "val": 5956
+  },
+  "sources": [
+    "EBD",
+    "xbd"
+  ],
+  "prompt": "Give change description between two satellite images.\nOutput answer in a news style with a few sentences using precise phrases separated by commas.",
+  "image_size": 512,
+  "min_pixels": 3136,
+  "max_pixels": 262144,
+  "dtype": "float16",
+  "attention": "eager",
+  "placement": {
+    "mode": "auto",
+    "gpu_gib": 12,
+    "cpu_gib": 48
+  },
+  "batch_size": 1,
+  "max_new_tokens": 512,
+  "do_sample": false,
+  "num_beams": 1,
+  "repetition_penalty": 1.0,
+  "seed": 7,
+  "threads": 4,
+  "metrics_config": "configs/captioning_rscc_full.json",
+  "test_set": "official",
+  "expected_test_pairs": 988,
+  "chg2cap_validation": "output/rscc/rscc-full-validation-v1/best-predictions.json",
+  "chg2cap_test": "output/rscc/rscc-full-test-v1/best-predictions.json",
+  "chg2cap_validation_scores": "output/rscc/rscc-full-validation-v1/scores",
+  "chg2cap_test_scores": "output/rscc/rscc-full-test-v1/scores"
+}
