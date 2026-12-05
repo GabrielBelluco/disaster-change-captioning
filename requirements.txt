@@ -1,0 +1,4 @@
+# Install the pinned PyTorch and torchvision wheels for your platform first.
+numpy==1.26.4
+Pillow==12.0.0
+einops==0.8.1

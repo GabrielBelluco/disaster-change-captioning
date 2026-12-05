@@ -190,7 +190,6 @@ class DecoderTransformer(nn.Module):
         super(DecoderTransformer, self).__init__()
 
         # n_layers = 1
-        print("decoder_n_layers=",n_layers)
 
         self.feature_dim = feature_dim
         self.embed_dim = feature_dim
@@ -238,7 +237,7 @@ class DecoderTransformer(nn.Module):
         
         word_length = encoded_captions.size(1)
         mask = torch.triu(torch.ones(word_length, word_length) * float('-inf'), diagonal=1)
-        mask = mask.cuda()
+        mask = mask.to(encoded_captions.device)
         tgt_pad_mask = (encoded_captions == self.word_vocab['<NULL>'])|(encoded_captions == self.word_vocab['<END>'])
         word_emb = self.vocab_embedding(encoded_captions) #(batch, length, feature_dim)
         word_emb = word_emb.transpose(1, 0)#(length, batch, feature_dim)
@@ -267,12 +266,12 @@ class DecoderTransformer(nn.Module):
         batch, channel = x.size(0), x.size(1)
         x = x.view(batch, channel, -1).permute(2, 0, 1)#(hw, batch_size, feature_dim)
 
-        tgt = torch.zeros(batch, self.max_lengths).to(torch.int64).cuda()
+        tgt = torch.zeros(batch, self.max_lengths, dtype=torch.long, device=x.device)
 
         mask = torch.triu(torch.ones(self.max_lengths, self.max_lengths) * float('-inf'), diagonal=1)
-        mask = mask.cuda()
-        tgt[:, 0] = torch.LongTensor([self.word_vocab['<START>']] *batch).cuda() #(batch_size*k, 1)
-        seqs = torch.LongTensor([[self.word_vocab['<START>']]] *batch).cuda()
+        mask = mask.to(x.device)
+        tgt[:, 0] = self.word_vocab['<START>']
+        seqs = tgt[:, :1].clone()
         #Weight = torch.zeros(1, self.max_lengths, x.size(0)).cuda()
         for step in range(self.max_lengths):
             tgt_pad_mask = (tgt == self.word_vocab['<NULL>'])
@@ -312,14 +311,14 @@ class DecoderTransformer(nn.Module):
         batch, channel, h, w = x.shape
         x = x.view(batch, channel, -1).unsqueeze(0).expand(k, -1, -1, -1).reshape(batch*k, channel, h*w).permute(2, 0, 1) #(h*w, batch, feature_dim)
 
-        tgt = torch.zeros(k*batch, self.max_lengths).to(torch.int64).cuda()
+        tgt = torch.zeros(k*batch, self.max_lengths, dtype=torch.long, device=x.device)
 
         mask = (torch.triu(torch.ones(self.max_lengths, self.max_lengths)) == 1).transpose(0, 1)
         mask = mask.float().masked_fill(mask == 0, float('-inf')).masked_fill(mask == 1, float(0.0))
-        mask = mask.cuda()
-        tgt[:, 0] = torch.LongTensor([self.word_vocab['<START>']] *batch*k).cuda() #(batch_size*k, 1)
-        seqs = torch.LongTensor([[self.word_vocab['<START>']]] *batch*k).cuda()
-        top_k_scores = torch.zeros(k*batch, 1).cuda()
+        mask = mask.to(x.device)
+        tgt[:, 0] = self.word_vocab['<START>']
+        seqs = tgt[:, :1].clone()
+        top_k_scores = torch.zeros(k*batch, 1, device=x.device)
         complete_seqs = []
         complete_seqs_scores = []
         for step in range(self.max_lengths):

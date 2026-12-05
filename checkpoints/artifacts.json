@@ -1,0 +1,30 @@
+{
+  "ep19": {
+    "filename": "best.pth",
+    "epoch": 19,
+    "step": 993244,
+    "validation_loss": 2.3534965327476103,
+    "bytes": 3609899084,
+    "sha256": "fd4b8e10c5c9f3a5ae81ed6490452cda309a8fb5e584e29a8a03acd971e1292a",
+    "vocab_sha256": "e758a28f99fe3f6c01be96a21737880d0ed6e334e45d300c722b8cfd28a52c97",
+    "manifest_sha256": "cdd3753cf7bce054cba0567786916774ad268175cfbf178dd573e17e32a25024",
+    "max_length": 551,
+    "generation_limit": 551,
+    "image_size": 256,
+    "vocab_size": 10674
+  },
+  "ep14": {
+    "filename": "best.pth",
+    "epoch": 14,
+    "step": 203392,
+    "validation_loss": 2.9138828961593273,
+    "bytes": 3398522950,
+    "sha256": "5982e946ef942a76b683f6f03df37a9d4b3f4628a62b4c6ef26a110eb8da849c",
+    "vocab_sha256": "3aabaa2a81d32d3d704d4d71a8d77353943fd373742fbb5f9d075f1257712d96",
+    "manifest_sha256": "3b9addc4e8e7451c7097f948dbe80276a96cb72d5bf4f8b8adfa8b91bdc73c13",
+    "max_length": 551,
+    "generation_limit": 551,
+    "image_size": 256,
+    "vocab_size": 6379
+  }
+}

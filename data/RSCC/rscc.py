@@ -173,6 +173,23 @@ def resolve_image(root, relative, phase):
     raise FileNotFoundError(str(candidates[0]))
 
 
+IMAGENET_MEAN = (.485, .456, .406)
+IMAGENET_STD = (.229, .224, .225)
+
+
+def rgb_tensor(path, image_size):
+    import numpy as np
+    import torch
+    from PIL import Image
+
+    with Image.open(path) as image:
+        if image.mode != 'RGB':
+            raise ValueError('Expected an RGB image: ' + str(path))
+        resized = image.resize((image_size, image_size), Image.Resampling.BILINEAR)
+        array = np.array(resized, dtype=np.float32) / 255.0
+    return torch.from_numpy(array).permute(2, 0, 1)
+
+
 class RSCCDataset:
     """Map-style Torch dataset; returns the same seven fields as LEVIRCCDataset.
 
@@ -197,8 +214,8 @@ class RSCCDataset:
         self.vocab = vocab
         self.max_length = max_length
         self.image_size = image_size
-        self.mean = torch.tensor([.485, .456, .406]).view(3, 1, 1)
-        self.std = torch.tensor([.229, .224, .225]).view(3, 1, 1)
+        self.mean = torch.tensor(IMAGENET_MEAN).view(3, 1, 1)
+        self.std = torch.tensor(IMAGENET_STD).view(3, 1, 1)
         self.paths = []
         for r in self.records:
             if len(tokenize(r['caption'])) > max_length:
@@ -210,17 +227,9 @@ class RSCCDataset:
         return len(self.records)
 
     def __getitem__(self, index):
-        import numpy as np
         import torch
-        from PIL import Image
-        images = []
-        for path in self.paths[index]:
-            with Image.open(path) as image:
-                if image.mode != 'RGB':
-                    raise ValueError('Expected an RGB image: ' + str(path))
-                image = image.resize((self.image_size, self.image_size), Image.Resampling.BILINEAR)
-                array = np.array(image, dtype=np.float32) / 255.0
-            images.append((torch.from_numpy(array).permute(2, 0, 1) - self.mean) / self.std)
+        images = [(rgb_tensor(path, self.image_size) - self.mean) / self.std
+                  for path in self.paths[index]]
         record = self.records[index]
         tokens = tokenize(record['caption'])
         encoded = torch.zeros(self.max_length, dtype=torch.long)

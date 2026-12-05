@@ -8,7 +8,7 @@ class Encoder(nn.Module):
     Encoder.
     """
 
-    def __init__(self, network):
+    def __init__(self, network, *, pretrained=True):
         super(Encoder, self).__init__()
         self.network = network
         if self.network=='alexnet': #256,7,7
@@ -36,7 +36,8 @@ class Encoder(nn.Module):
             cnn = models.resnet50(pretrained=True)  
             modules = list(cnn.children())[:-2]
         elif self.network=='resnet101':  #2048,1/32H,1/32W
-            cnn = models.resnet101(pretrained=True)  
+            weights = models.ResNet101_Weights.IMAGENET1K_V1 if pretrained else None
+            cnn = models.resnet101(weights=weights)
             # Remove linear and pool layers (since we're not doing classification)
             modules = list(cnn.children())[:-2]
         elif self.network=='resnet152': #512,1/32H,1/32W
@@ -188,8 +189,8 @@ class AttentiveEncoder(nn.Module):
 
     def forward(self, img1, img2):
         batch, c, h, w = img1.shape
-        pos_h = torch.arange(h).cuda()
-        pos_w = torch.arange(w).cuda()
+        pos_h = torch.arange(h, device=img1.device)
+        pos_w = torch.arange(w, device=img1.device)
         embed_h = self.w_embedding(pos_h)
         embed_w = self.h_embedding(pos_w)
         pos_embedding = torch.cat([embed_w.unsqueeze(0).repeat(h, 1, 1),
