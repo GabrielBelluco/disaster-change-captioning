@@ -9,7 +9,7 @@ The principal model is **ep19 (EBD+xBD)**. The selected **ep14 (EBD)** weights d
 
 The intended distribution is a model repository at Hugging Face Hub, subject to rights clearance and author approval. The release link and model ID will be added when authorized. Until then, use the original files from the author. The [model card](../docs/model_card.md) supplies the architecture and preprocessing; [artifacts.json](artifacts.json) gives machine-readable hashes, vocabulary sizes and the selection parameters.
 
-After clearance, retrieve only the selected files:
+After clearance, install the Hugging Face CLI with `python -m pip install huggingface_hub` and retrieve the selected files:
 
 ```bash
 # Set MODEL_REPO to the published Hugging Face model ID once announced.
