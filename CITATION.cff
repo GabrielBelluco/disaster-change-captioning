@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite the undergraduate thesis."
+title: "Chg2Cap-Disasters"
+authors:
+  - family-names: "Perez"
+    given-names: "Gabriel Belluco"
+preferred-citation:
+  type: thesis
+  title: "Geração de Legendas de Mudança em Cenários de Desastres Naturais a partir de Imagens Bitemporais de Sensoriamento Remoto com Transformer"
+  authors:
+    - family-names: "Perez"
+      given-names: "Gabriel Belluco"
+  institution:
+    name: "Universidade Federal de Itajubá"
+  year: 2026
+  thesis-type: "Undergraduate thesis in Computer Science"
