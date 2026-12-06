@@ -1,4 +1,4 @@
-# Chg2Cap-Disasters
+# disaster-change-captioning
 
 An adaptation of Chang and Ghamisi's [Chg2Cap](https://github.com/ShizhenChang/Chg2Cap) for English change captioning from before-and-after satellite imagery of natural disasters. The study asks how a trained change captioner and two pretrained vision-language models describe the same disaster scenes, and where the resulting text exceeds what the imagery can support.
 

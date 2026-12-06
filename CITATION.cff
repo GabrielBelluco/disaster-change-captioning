@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this research, please cite the undergraduate thesis."
-title: "Chg2Cap-Disasters"
+title: "disaster-change-captioning"
 authors:
   - family-names: "Perez"
     given-names: "Gabriel Belluco"
