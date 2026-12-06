@@ -23,7 +23,7 @@ RESULTS = Path('results/official_test')
 METRICS = ['BLEU_4', 'ROUGE_L', 'METEOR_NLTK', 'ST5_SCS', 'BERTScore_F1', 'repeated_trigrams']
 RUNS = {
     'Chg2Cap época 19': (RESULTS/'chg2cap/predictions.json', RESULTS/'chg2cap/scores', 'best'),
-    'RSCCM': (RESULTS/'rsccm/predictions.json', RESULTS/'rsccm/scores', 'qwen'),
+    'RSCCM': (RESULTS/'rsccm/predictions.json', RESULTS/'rsccm/scores', 'rsccm'),
     'Qwen 3B': (RESULTS/'qwen/predictions.json', RESULTS/'qwen/scores', 'qwen'),
 }
 INPUTS = {}

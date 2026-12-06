@@ -19,6 +19,18 @@ For training and the historical GPU evaluator, prefetch the exact backbone to th
 venv_rocm/bin/python -c 'from torchvision.models import ResNet101_Weights; ResNet101_Weights.IMAGENET1K_V1.get_state_dict(progress=True, check_hash=True)'
 ```
 
+### Why there are several requirement files
+
+Each stage ran in its own Python environment because their pinned libraries conflict. Keep them separate.
+
+| File | Environment | Used for |
+| --- | --- | --- |
+| `requirements.txt` | inference | `predict.py` on CPU or GPU |
+| `configs/training_requirements.txt` + `configs/rocm_constraints.txt` | `venv_rocm` | Chg2Cap training and evaluation |
+| `configs/qwen_requirements.txt` + `configs/qwen_constraints.txt` | VLM | RSCCM and Qwen generation |
+| `configs/semantic_requirements.txt` | semantic metrics | ST5-SCS and BERTScore |
+| `configs/meteor_requirements.txt` | METEOR | NLTK METEOR |
+
 ## Prepare inputs
 
 Follow the [data guide](../data/README.md) to obtain the image sources, restore both exact manifests and configure paths. The training config is `configs/captioning_rscc_full.json`. The recorded run configurations are under [configs/recorded](../configs/recorded), with workspace paths replaced by relative equivalents. The [checkpoint catalog](../checkpoints/artifacts.json) binds each checkpoint to its matching manifest and vocabulary.
