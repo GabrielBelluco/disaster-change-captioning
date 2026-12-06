@@ -24,6 +24,6 @@ The prediction files preserve the original English text, identifiers and token r
 | --- | ---: | ---: | ---: | ---: |
 | Chg2Cap epoch 19 | 11 | 18 | 18 | 2 |
 | RSCCM | 18 | 8 | 21 | 2 |
-| Qwen3B | 2 | 8 | 38 | 1 |
+| Qwen3B | 1 | 8 | 39 | 1 |
 
 The captions in `texto` are original English model outputs. The `observacao`, `comentario` and `classe` fields are the author's consolidated assessment in Portuguese. The gallery uses these same 147 captions and classes. [Expression analysis](brazilian_cases/expressions.csv) and [summary](brazilian_cases/resultados.txt) document occurrences of damage levels, numerical claims and categorical assurances. The word counts and comparison without Rio Bonito are descriptive. None is a substitute for the author-assigned fidelity classes.

@@ -4,11 +4,11 @@ rsccm 2 34695 35.1163967611336 35.18762677484787
 qwen 0 55023 55.691295546558706 55.691295546558706
 chg2cap Counter({'parcial': 18, 'nao_fiel': 18, 'fiel': 11, 'indeterminavel': 2})
 rsccm Counter({'nao_fiel': 21, 'fiel': 18, 'parcial': 8, 'indeterminavel': 2})
-qwen Counter({'nao_fiel': 38, 'parcial': 8, 'fiel': 2, 'indeterminavel': 1})
+qwen Counter({'nao_fiel': 39, 'parcial': 8, 'indeterminavel': 1, 'fiel': 1})
 expressões chg2cap [12, 9, 27]
 fiéis sem Rio chg2cap 11
 expressões rsccm [0, 0, 0]
 fiéis sem Rio rsccm 12
 expressões qwen [0, 0, 0]
-fiéis sem Rio qwen 2
+fiéis sem Rio qwen 1
 Entradas para conferência, incluindo contrastes 17

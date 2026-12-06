@@ -2,7 +2,7 @@
 
 ## Two Chg2Cap training stages
 
-The preliminary run used 18,215 EBD pairs. It retained the selected checkpoint from epoch 14, with the smallest complete-validation loss of 2.9138828961593273. The EBD+xBD experiment used a separate training run initialized with ImageNet backbone weights. It selected epoch 19 by complete-validation loss (2.3534965327476103). The saved main run records 23 complete epochs and an interruption while working on epoch 24. The training loss was token cross-entropy. Adam updated the attentive encoder and Transformer decoder while the shared ResNet-101 remained frozen. The saved training records describe caps, resume paths, batch size, random seed, validation policy and software versions. Compare the two variants only where their evaluated input IDs coincide.
+The preliminary run used 18,215 EBD pairs. It retained the selected checkpoint from epoch 14, with the smallest complete-validation loss of 2.9138828961593273. The EBD+xBD experiment used a separate training run initialized with ImageNet backbone weights. It selected epoch 19 by complete-validation loss (2.3534965327476103). The main run completed 25 epochs and stopped after six consecutive epochs without validation improvement. The training loss was token cross-entropy. Adam updated the attentive encoder and Transformer decoder while the shared ResNet-101 remained frozen. The saved training records describe caps, resume paths, batch size, random seed, validation policy and software versions. Compare the two variants only where their evaluated input IDs coincide.
 
 ## Official benchmark
 

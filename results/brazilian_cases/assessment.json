@@ -301,9 +301,13 @@
         "texto": "The post-event image reveals significant flooding, with water visibly encroaching upon residential areas, submerging parts of the landscape, and altering the terrain's appearance. Pre-event imagery showed intact infrastructure, dry land, and clear demarcations of agricultural plots, whereas the post-event scene exhibits widespread inundation, disrupted roadways, and potential damage to buildings."
       },
       "qwen": {
-        "classe": "fiel",
+        "classe": "nao_fiel",
         "comentario": "Descreve uma transformação de área urbana em rural, mas a mudança principal é o avanço da água. A ocupação urbana permanece reconhecível.",
-        "texto": "The satellite image on the left shows a densely populated urban area with numerous buildings and streets, while the image on the right depicts a more rural landscape with fields and fewer structures. The change suggests a shift from an urban to a predominantly agricultural setting."
+        "texto": "The satellite image on the left shows a densely populated urban area with numerous buildings and streets, while the image on the right depicts a more rural landscape with fields and fewer structures. The change suggests a shift from an urban to a predominantly agricultural setting.",
+        "correcao_pos_defesa": {
+          "classe_anterior": "fiel",
+          "motivo": "A classe contradizia o comentário da própria ficha: a legenda omite a inundação e descreve transformação urbana em rural."
+        }
       }
     }
   },
@@ -324,8 +328,12 @@
       },
       "qwen": {
         "classe": "nao_fiel",
-        "comentario": "Descreve uma transformação de área urbana em rural, mas a mudança principal é o avanço da água. A ocupação urbana permanece reconhecível.",
-        "texto": "The satellite image on the left shows a dense forest with a few scattered buildings and a road running through it. In contrast, the image on the right reveals significant changes, including the clearing of a large area of forest, the construction of a new road, and the presence of additional buildings, indicating human activity and development in the region."
+        "comentario": "Comentário original copiado por engano de r1c1 (ver correcao_pos_defesa). Classe mantida: Não fiel.",
+        "texto": "The satellite image on the left shows a dense forest with a few scattered buildings and a road running through it. In contrast, the image on the right reveals significant changes, including the clearing of a large area of forest, the construction of a new road, and the presence of additional buildings, indicating human activity and development in the region.",
+        "correcao_pos_defesa": {
+          "comentario_anterior": "Descreve uma transformação de área urbana em rural, mas a mudança principal é o avanço da água. A ocupação urbana permanece reconhecível.",
+          "motivo": "Comentário copiado por engano de r1c1. A classe Não fiel foi mantida."
+        }
       }
     }
   },

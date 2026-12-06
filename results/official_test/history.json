@@ -205,5 +205,23 @@
     "train_loss": 2.166165408512899,
     "val_loss": 2.3629723543252776,
     "wall_seconds": 205931.05655227997
+  },
+  {
+    "epoch": 24,
+    "steps": 1254624,
+    "batches": 52276,
+    "full_epoch": true,
+    "train_loss": 2.1595348844123117,
+    "val_loss": 2.3756568175306785,
+    "wall_seconds": 214622.71835816797
+  },
+  {
+    "epoch": 25,
+    "steps": 1306900,
+    "batches": 52276,
+    "full_epoch": true,
+    "train_loss": 2.1493322392370073,
+    "val_loss": 2.3883816292756013,
+    "wall_seconds": 223520.021075362
   }
 ]
